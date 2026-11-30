@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-11-29T06:09:24.980085Z",
+    "generated_at": "2026-11-30T06:13:55.904413Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 43,
+    "total_events": 41,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -58,40 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "f88b2a90d91ab08f",
-      "title": "Oceans Seminar Series | Irene Salinas Remiro | Immunity, Pore-Forming Toxins and Vertebrate Evolution",
-      "description": "Please join us for the next installment of our Fall Oceans Seminar Series! Irene Salinas Remiro - Immunity, Pore-Forming Toxins and Vertebrate Evolution Where: In-person at Boatworks Lecture Hall; livestreamed to Y2E2 299When: 12:00 - 1:00 PM We look forward to seeing you there!",
-      "url": "https://events.stanford.edu/event/oceans-seminar-series-irene-salinas-remiro-immunity-pore-forming-toxins-and-vertebrate-evolution",
-      "start_datetime": "2026-10-30T19:00:00",
-      "end_datetime": "2026-10-30T20:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Hopkins Marine Station, Boatworks",
-      "organizer": null,
-      "source": "stanford_virtual",
-      "category": "Class/Seminar",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "70d6c2681e3d0d95",
-      "title": "SDRC Friday Seminar 10.30.26",
-      "description": "Edgar Engleman, MD\nProfessor, Dept of Pathology, Dept of Medicine, Stanford University\n\n\"Manipulating Immune Tolerance to Prevent and Treat Disease\"",
-      "url": "https://events.stanford.edu/event/sdrc-friday-seminar-103026",
-      "start_datetime": "2026-10-30T19:00:00",
-      "end_datetime": "2026-10-30T20:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Beckman Center, B302",
-      "organizer": null,
-      "source": "stanford_virtual",
-      "category": "Class/Seminar",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "2e5d6a0efa7ed4df",
       "title": "TWiV 1371: How to Bat Away Marburg Virus",
@@ -401,7 +367,7 @@
     {
       "id": "4ea9ecd7c58e7e22",
       "title": "TWiV 1378: Clinical Update with Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nRecorded during pediatric infectious disease grand rounds at Weill/Cornell in New York City, Daniel Griffin and Vincent Racaniello are once again horror-struck by 13 measles-associated deaths in the US before Thanksgiving, reporting long-term circulation of Hantavirus in Patagonia, how the COVID-19 pandemic facilitated the increase in confirmed opportunistic disease diagnoses, and the association of HSV-1 infection and neurological complications before Dr. Griffin deep dives into recent statistics on RSV, influenza, SARS-CoV-2 infections and measles, and the FDA-approved package inserts for the RSV biologic products. Click arrow to play Download TWiV 1378 (33 MB .mp3, 55 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak (Science) Persistent Fungal Mortality in the United States Following the COVID-19 Pandemic Peak, 2022-2025 (Public Health Reports) Respiratory Illnesses Data Channel (CDC: Respiratory Illnesses) Association Between Herpes Simplex Virus-1 Infection and Dementia or Alzheimer\u2019s Disease: A Systematic Review and Meta-Analysis (OFID) Welcome back, measles! (reddit) Measles, Mumps, Rubella Immunization and the Resurgence of Measles in America (Annals of Internal Medicine) Virginia Department of Health Announces First Measles-Associated Death in 2026 (VDH: Virginia Department of Health) Mea",
+      "description": "[Podcast: This Week in Virology]\n\nRecorded during pediatric infectious disease grand rounds at Weill/Cornell in New York City, Daniel Griffin and Vincent Racaniello are once again horror-struck by 13 measles-associated deaths in the US before Thanksgiving, reporting long-term circulation of Hantavirus in Patagonia, how the COVID-19 pandemic facilitated the increase in confirmed opportunistic disease diagnoses, and the association of HSV-1 infection and neurological complications before Dr. Griffin deep dives into recent statistics on Ebola, influenza, SARS-CoV-2 infections, and measles. Click arrow to play Download&nbsp; TWiV 1378 (33 MB .mp3, 55 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak (Science) 4:02 Persistent Fungal Mortality in the United States Following the COVID-19 Pandemic Peak, 2022-2025 (Public Health Reports) Respiratory Illnesses Data Channel (CDC: Respiratory Illnesses) 5:50 Association Between Herpes Simplex Virus-1 Infection and Dementia or Alzheimer\u2019s Disease: A Systematic Review and Meta-Analysis (OFID) 7:06 Welcome back, measles! (reddit) 10:45 Measles, Mumps, Rubella Immunization and the Resurgence of Measles in America (Annals of Internal Medicine) 11:21 Virginia Department of Health Announces First Measles-Associated Death in 2026 (VDH: Virginia Department of Health) 16:05 Measles (Commonwe",
       "url": "https://www.microbe.tv/twiv/twiv-1378/",
       "start_datetime": "2026-11-28T05:00:00",
       "end_datetime": null,
@@ -418,7 +384,7 @@
     {
       "id": "31265f246052db86",
       "title": "TWiV 1379: Gut Egoviruses and Phage Prospecting",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains an environmental sampling workflow for the discovery of bacteriophages capable of infecting antibiotic-\u00adresistant pathogens, and the closest relatives of poxviruses found in human and animal intestines worldwide. . Hosts: Vincent Racaniello , Kathy Spindler , and Jolene Ramsey Click arrow to play Download TWiV 1379 (68 MB .mp3, 112 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV NIH Director calls for probe of &#8216;proximal origins&#8217; paper (Science) Supreme Court denies grant cuts by Trump (Nature) Large scale bacteriophage prospecting (eLife) Closest relatives of poxviruses in animal guts (Nature) Tom Delmont on TWiV 1281 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week Kathy &#8211; Stumblework Studios Sewing machine Jolene &#8211; Trustworthy communication from scientists (UK) survey and practices Vincent &#8211; QED The Strange Theory of Light and Matter by Richard Feynman Listener Pick Susana &#8211; Paul Has Measles Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1379: Gut Egoviruses and Phage Prospecting first appeared on This Week in Virology .",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains an environmental sampling workflow for the discovery of bacteriophages capable of infecting antibiotic-\u00adresistant pathogens, and the closest relatives of poxviruses found in human and animal intestines worldwide. . Hosts:&nbsp; Vincent Racaniello , Kathy Spindler , and Jolene Ramsey Click arrow to play Download TWiV 1379 (68 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 2:12 NIH Director calls for probe of &#8216;proximal origins&#8217; paper (Science) 2:34 Supreme Court denies grant cuts by Trump (Nature) 7:03 Large scale bacteriophage prospecting (eLife) 12:20 Closest relatives of poxviruses in animal guts (Nature) 47:44 Tom Delmont on TWiV 1281 48:29 Letters read on TWiV 1379 1:24:17 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:38:23 Kathy &#8211; Stumblework Studios &nbsp; &nbsp; Sewing machine Jolene &#8211; Trustworthy communication from scientists (UK) survey and practices Vincent &#8211; QED The Strange Theory of Light and Matter by Richard Feynman Listener Pick Susana &#8211; Paul Has Measles Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1379: Gut Egoviruses and Phage Prospecting first appeared on This Week in Virology .",
       "url": "https://www.microbe.tv/twiv/twiv-1379/",
       "start_datetime": "2026-11-29T05:00:00",
       "end_datetime": null,
