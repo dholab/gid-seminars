@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-11-30T06:13:55.904413Z",
+    "generated_at": "2026-12-01T06:13:00.395131Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 41,
+    "total_events": 39,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -58,23 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "2e5d6a0efa7ed4df",
-      "title": "TWiV 1371: How to Bat Away Marburg Virus",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV discusses an outbreak of H5N1 influenza viruses in Utah farmed mink, and divergent species-specific antiviral responses in Marburg virus infected cells from reservoir bats and humans. Hosts:&nbsp; Vincent Racaniello , Alan Dove , and Rich Condit Click arrow to play Download TWiV 1371 (66 MB .mp3, 110 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 2:34 H5N1 influenza virus in Utah farmed mink (virological.org) 10:55 Species specific responses to Marburg virus (Cell Rep) 42:17 Letters read on TWiV 1371 1:02:47 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:32:30 Rich &#8211; The effect of a hiding box on stress levels and body weight in Dutch shelter cats; a randomized controlled trial Alan &#8211; Edward Gorey&#8217;s version of a tarot card deck Vincent &#8211; Wellcome Global Monitor 2026: Trust in science under pressure Listener Pick Anne &#8211; Blockers, by Michael Lewis Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1371: How to Bat Away Marburg Virus first appeared on This Week in Virology .",
-      "url": "https://www.microbe.tv/twiv/twiv-1371/",
-      "start_datetime": "2026-11-01T04:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "This Week in Virology",
-      "source": "twiv_podcast",
-      "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "d803dff97c7d06a2",
       "title": "IDWeek 2026: Clinical Takeaways, Hot Takes and Regular Bananas",
@@ -365,6 +348,23 @@
       "recording_url": null
     },
     {
+      "id": "521c3b3eac28c289",
+      "title": "Register for the Webinar",
+      "description": null,
+      "url": "https://www.iasusa.org/events/webinar-2026-bacteriophage/",
+      "start_datetime": "2026-11-23T00:00:00",
+      "end_datetime": null,
+      "timezone": "America/Los_Angeles",
+      "location": "Online",
+      "organizer": null,
+      "source": "iasusa_webinars",
+      "category": "IAS-USA",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
       "id": "4ea9ecd7c58e7e22",
       "title": "TWiV 1378: Clinical Update with Dr. Daniel Griffin",
       "description": "[Podcast: This Week in Virology]\n\nRecorded during pediatric infectious disease grand rounds at Weill/Cornell in New York City, Daniel Griffin and Vincent Racaniello are once again horror-struck by 13 measles-associated deaths in the US before Thanksgiving, reporting long-term circulation of Hantavirus in Patagonia, how the COVID-19 pandemic facilitated the increase in confirmed opportunistic disease diagnoses, and the association of HSV-1 infection and neurological complications before Dr. Griffin deep dives into recent statistics on Ebola, influenza, SARS-CoV-2 infections, and measles. Click arrow to play Download&nbsp; TWiV 1378 (33 MB .mp3, 55 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak (Science) 4:02 Persistent Fungal Mortality in the United States Following the COVID-19 Pandemic Peak, 2022-2025 (Public Health Reports) Respiratory Illnesses Data Channel (CDC: Respiratory Illnesses) 5:50 Association Between Herpes Simplex Virus-1 Infection and Dementia or Alzheimer\u2019s Disease: A Systematic Review and Meta-Analysis (OFID) 7:06 Welcome back, measles! (reddit) 10:45 Measles, Mumps, Rubella Immunization and the Resurgence of Measles in America (Annals of Internal Medicine) 11:21 Virginia Department of Health Announces First Measles-Associated Death in 2026 (VDH: Virginia Department of Health) 16:05 Measles (Commonwe",
@@ -393,40 +393,6 @@
       "organizer": "This Week in Virology",
       "source": "twiv_podcast",
       "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "056b5f0f4ccb7ddb",
-      "title": "Engineering the Future of Antibacterial Therapy: CAPT-CEP and the US Approach to Advancing Bacteriophage Therapy",
-      "description": null,
-      "url": "https://www.iasusa.org/events/webinar-2026-bacteriophage/",
-      "start_datetime": "2026-11-30T08:00:00",
-      "end_datetime": null,
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "iasusa_webinars",
-      "category": "IAS-USA",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "3c96cdaaab07846a",
-      "title": "World AIDS Day 2026 \u2013 Online talk show",
-      "description": "WHO is convening a high-level virtual talk show to commemorate World AIDS Day 2026, under the theme \u201cEnding AIDS starts with access\u201d. The event will convey a powerful message of hope, urgency and solidarity that ending AIDS as a public health threat is achievable through sustained political leadership, investment, innovation and a collective commitment to ensuring equitable access to lifesaving HIV prevention, testing, treatment and care for everyone, everywhere.",
-      "url": "https://www.who.int/news-room/events/detail/2026/11/30/default-calendar/world-aids-day-2026-online-talk-show",
-      "start_datetime": "2026-11-30T12:30:00",
-      "end_datetime": "2026-11-30T15:00:00",
-      "timezone": "UTC",
-      "location": "Online/Geneva",
-      "organizer": "World Health Organization",
-      "source": "who_events",
-      "category": "WHO",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
@@ -604,8 +570,8 @@
     },
     {
       "id": "a3cb2fe1b9f1122f",
-      "title": "When a \u201cSalami Slice\u201d Becomes a Maritime Blockade: China\u2019s Maritime Disruptions in the Indo-Pacific and Consequences for Human Populations",
-      "description": "About the event: China is practicing gray-zone coercion in the Indo-Pacific, deploying military vessels for drills in the waters between Taiwan and the Philippines. This \u201csalami-slicing\u201d strategy, advanced under Xi Jinping, incrementally escalates pressure on neighboring states while remaining below the threshold of open conflict. Disruption of critical sea lanes\u2014through which fuel and food supplies transit\u2014would have catastrophic implications for human populations dependent on uninterrupted maritime traffic. This talk presents research from the Stanford Geopolitical Coercion and Global Health Impact Initiative on maritime disruptions in the Indo-Pacific and what they would mean for human populations if maritime traffic were interrupted in a manner comparable to a closure of the Strait of Hormuz, with particular attention to effects on food security, energy access, and maternal and child health.\n\nAbout the speaker: Dr. Ruth Gibson is a Visiting Scholar at the Center for Innovation in Global Health, Affiliated Scholar at CISAC and the Founding Executive Director of the Stanford Geopolitical Human Impact Research Lab\u2014the first research initiative at Stanford University dedicated to examining how geopolitical decisions shape human lives, with particular attention to children. Based in the Department of Pediatrics at the Stanford School of Medicine, the Initiative brings together health modeling, open-source intelligence, and international humanitarian law to produce rigorous, policy-relevant scholarship. She co-leads The Lancet Series on Foreign Engagement and Health in an Era of Geopolitical Crisis with Professor Gary Darmstadt. Dr. Gibson earned her PhD in geopolitical coercion and global health from the University of British Columbia and completed postdoctoral training at Stanford\u2019s Center for International Security and Cooperation from 2022 to 2025. Drawing on more than a decade of international global health experience across five continents, her research focuses ",
+      "title": "Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson",
+      "description": "About the event: This presentation with Dr. Ruth Gibson focuses on maritime issues and models of disruptions and blockades, examining cascading humanitarian impacts on food security, energy access, and maternal and child health. The presentation will feature collective work by Stanford Nenya (see the open-access educational model of maritime disruptions of oil shipments using open access data here), Stanford Model to World Lab in their proof-of-concept frontier AI-world modeling of maritime disruptions (see the energy observatory online here - built by Stanford Professor Jose Blanchet and Stanford doctoral candidate Khizar Qureshi using internal Stanford maritime and trade data), and Ray Powell, founding director of SeaLight, a not-for-profit on maritime issues in the Indo-Pacific, who will also moderate the session. We will discuss how interruptions to critical sea lanes can produce widespread human consequences. This session will also discuss the Lancet Series on Foreign Policy and Global Health in an Era of Geopolitical Crisis, which will be announced as a published comment in the Lancet on December 2nd, in advance of this CISAC presentation on December 3rd. \n\nAbout the speaker: Dr. Ruth Gibson is a Visiting Scholar at the Center for Innovation in Global Health, Affiliated Scholar at CISAC and the Founding Executive Director of the Stanford Geopolitical Human Impact Research Lab\u2014the first research initiative at Stanford University dedicated to examining how geopolitical decisions shape human lives, with particular attention to children. Based in the Department of Pediatrics at the Stanford School of Medicine, the Initiative brings together health modeling, open-source intelligence, and international humanitarian law to produce rigorous, policy-relevant scholarship. She co-leads The Lancet Series on Foreign Engagement and Health in an Era of Geopolitical Crisis with Professor Gary Darmstadt. Dr. Gibson earned her PhD in geopolitical coercion and global health from",
       "url": "https://events.stanford.edu/event/when-a-salami-slice-becomes-a-maritime-blockade-chinas-maritime-disruptions-in-the-indo-pacific-and-consequences-for-human-populations",
       "start_datetime": "2026-12-03T23:30:00",
       "end_datetime": "2026-12-04T01:00:00",
