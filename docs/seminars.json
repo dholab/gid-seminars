@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-01T06:13:00.395131Z",
+    "generated_at": "2026-12-02T06:12:43.854152Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 39,
+    "total_events": 36,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -348,23 +348,6 @@
       "recording_url": null
     },
     {
-      "id": "521c3b3eac28c289",
-      "title": "Register for the Webinar",
-      "description": null,
-      "url": "https://www.iasusa.org/events/webinar-2026-bacteriophage/",
-      "start_datetime": "2026-11-23T00:00:00",
-      "end_datetime": null,
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "iasusa_webinars",
-      "category": "IAS-USA",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "4ea9ecd7c58e7e22",
       "title": "TWiV 1378: Clinical Update with Dr. Daniel Griffin",
       "description": "[Podcast: This Week in Virology]\n\nRecorded during pediatric infectious disease grand rounds at Weill/Cornell in New York City, Daniel Griffin and Vincent Racaniello are once again horror-struck by 13 measles-associated deaths in the US before Thanksgiving, reporting long-term circulation of Hantavirus in Patagonia, how the COVID-19 pandemic facilitated the increase in confirmed opportunistic disease diagnoses, and the association of HSV-1 infection and neurological complications before Dr. Griffin deep dives into recent statistics on Ebola, influenza, SARS-CoV-2 infections, and measles. Click arrow to play Download&nbsp; TWiV 1378 (33 MB .mp3, 55 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak (Science) 4:02 Persistent Fungal Mortality in the United States Following the COVID-19 Pandemic Peak, 2022-2025 (Public Health Reports) Respiratory Illnesses Data Channel (CDC: Respiratory Illnesses) 5:50 Association Between Herpes Simplex Virus-1 Infection and Dementia or Alzheimer\u2019s Disease: A Systematic Review and Meta-Analysis (OFID) 7:06 Welcome back, measles! (reddit) 10:45 Measles, Mumps, Rubella Immunization and the Resurgence of Measles in America (Annals of Internal Medicine) 11:21 Virginia Department of Health Announces First Measles-Associated Death in 2026 (VDH: Virginia Department of Health) 16:05 Measles (Commonwe",
@@ -399,40 +382,6 @@
       "recording_url": null
     },
     {
-      "id": "7eea1e24ff074382",
-      "title": "NYC World AIDS Day at Times Square",
-      "description": null,
-      "url": "https://avac.org/event/nyc-world-aids-day-at-times-square/",
-      "start_datetime": "2026-12-01T00:00:00",
-      "end_datetime": null,
-      "timezone": "America/New_York",
-      "location": null,
-      "organizer": "AVAC",
-      "source": "avac_events",
-      "category": "AVAC",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "d4b0b47e94eeb41c",
-      "title": "World AIDS Day 2026 \u2013 Ending AIDS starts with access",
-      "description": "On 1 December WHO joins partners and communities to commemorate World AIDS Day 2026, under the theme \"Ending AIDS starts with access\", calling for renewed political commitment, sustained investment and collective action to ensure equitable access to HIV prevention, testing, treatment and care for everyone, everywhere to end AIDS by 2030.",
-      "url": "https://www.who.int/news-room/events/detail/2026/12/01/default-calendar/world-aids-day-2026---ending-aids-starts-with-access",
-      "start_datetime": "2026-12-01T00:00:00",
-      "end_datetime": "2026-12-02T00:00:00",
-      "timezone": "UTC",
-      "location": "Online/Geneva",
-      "organizer": "World Health Organization",
-      "source": "who_events",
-      "category": "WHO",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "d4c523e23a82fa6e",
       "title": "APACI Webinar \u2013 Current Issues and Advances in Pandemic Influenza Preparedness",
       "description": "1 December 2026 - 11:00am \u2013 1:00pm  (Hong Kong Time), Online Webinar",
@@ -461,23 +410,6 @@
       "organizer": "ISRV",
       "source": "isrv_events",
       "category": "ISRV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "b9c8dd1670cc9e16",
-      "title": "World AIDS Day",
-      "description": "Event interval: Single day event\nAccessibility Contact: mlouella@uw.edu\nEvent Types: Ceremonies\n\nPlease save the evening of Tuesday, December 1 for a very special World AIDS Day gathering.\n\nRETHINK. REBUILD. RISE.\nWorld AIDS Day, Reimagined.\n\nTuesday, December 1, 2026\n5:00-8:00 PM\nSeattle Central Library",
-      "url": null,
-      "start_datetime": "2026-12-02T01:00:00",
-      "end_datetime": "2026-12-02T04:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "uw_cfar",
-      "category": "Fred Hutch Center for AIDS Research (CFAR)",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
@@ -620,6 +552,23 @@
       "recording_url": null
     },
     {
+      "id": "cf963043ffd0bcd9",
+      "title": "Extraordinary Meeting of the Strategic Advisory Group of Experts (SAGE) on Immunization 8 December 2026",
+      "description": "This extraordinary virtual meeting of the Strategic Advisory Group of Experts on Immunization (SAGE) is taking place on 8 December 2026.",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/08/default-calendar/extraordinary-meeting-of-the-strategic-advisory-group-of-experts-(sage)-on-immunization-8-december-2026",
+      "start_datetime": "2026-12-08T00:00:00",
+      "end_datetime": "2026-12-09T00:00:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
       "id": "374e352e29346d9a",
       "title": "Understanding Anal Pleasure and Health: There\u2019s Always More to Know",
       "description": null,
@@ -706,7 +655,7 @@
     },
     {
       "id": "a955f3b44d34a3f6",
-      "title": "Current Strategies for Antiretroviral Management in HIV",
+      "title": "Hot Off the Press: Updated HIV Treatment Guidelines Published Dec 1, 2026",
       "description": null,
       "url": "https://www.iasusa.org/events/webinar-2026-clinical-treatment-panel/",
       "start_datetime": "2026-12-17T12:30:00",
