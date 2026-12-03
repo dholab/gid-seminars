@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-02T06:12:43.854152Z",
+    "generated_at": "2026-12-03T06:12:55.973427Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 36,
+    "total_events": 35,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -416,23 +416,6 @@
       "recording_url": null
     },
     {
-      "id": "cea23f4182f5cceb",
-      "title": "CFAR Manuscript Writing Workshop (December 2-4)",
-      "description": "Event interval: Ongoing event\nAccessibility Contact: Jacqueline Williamson, jwilli3@uw.edu\nEvent Types: Lectures/Seminars,Workshops\nEvent sponsors: UW/Fred Hutch Center for AIDS Research\n\nThe CFAR Manuscript Writing Workshop is a hands on, intensive 3-day experience designed to support HIV/AIDS investigators in preparing their manuscripts for submission. Each day will focus on a different aspect of manuscript writing.\n\nClick here to register today!: \nhttps://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527\n\nEligibility Criteria:\nTo be eligible, you must...\n1. Be able to attend the entirety of the in-person workshop\n2. Be working on a manuscript at the time of the workshop\n3. Be involved in HIV/AIDS related research at a CFAR-affiliated institution (University of Washington, Fred Hutch, Seattle Children's, University of Hawai'i at Manoa)\n4. Be a CFAR Member: \nhttps://depts.washington.edu/cfar/get-involved/#tab-tour-2 or have applied for CFAR Membership: \nhttps://urldefense.com/v3/__https://app.smartsheet.com/b/form/68696b4286b541e1a7696ec01c1475d6__;!!K-Hz7m0Vt54!gFS9bVZ0KMX9areZkva0pjs7AC-BVDs3adpSBoXFuXBA7w3NPZxiBSPAi9DpBzVyHFDYUA8BH20law$ at the time of registration\n\n\nPlease submit your registration by November 4, 2026. We encourage you to register early as this event is capacity constrained. Once capacity has been reached, registrants will be placed on a waitlist. We will work to confirm your spot in a timely manner. If you are unsure whether your manuscript would be eligible, please contact Dr. Alison Roxby (aroxby@uw.edu).\n\nFor more information about this event, contact us at cfardev@uw.edu.",
-      "url": "https://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527",
-      "start_datetime": "2026-12-02T17:30:00",
-      "end_datetime": "2026-12-02T23:30:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Fred Hutch Cancer Center, South Lake Union Campus, Seattle, WA, Room details will be provided to registered participants",
-      "organizer": null,
-      "source": "uw_cfar",
-      "category": "Fred Hutch Center for AIDS Research (CFAR)",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "49aa4c3ad75cab35",
       "title": "Pediatric Pulmonology in the Primary Care Setting",
       "description": "OverviewPediatric primary care providers play an important role in diagnosing and managing children and young adults with pulmonary conditions. In this webinar, primary care providers will learn more about difficult to diagnose and treat pulmonary conditions that they may see in their practice. These could include severe or atypical asthma, recurrent or persistent pneumonia, sleep disorders (account for about 40% of all pulmonary referrals), abnormal chest radiographs, and chronic cough. Providers will leave this webinar with the ability to diagnose and provide daily management of these conditions and learn also when to consider consulting with a pediatric pulmonary specialist for advice.\n\nRegistrationRegistration for all practitioners - free\n\nTo register for this activity, please click HERE.\n\nCreditsAMA PRA Category 1 Credits\u2122 (1.00 hours), AAPA Category 1 CME credits (1.00 hours), ANCC Contact Hours (1.00 hours), Non-Physician Participation Credit (1.00 hours)\n\nTarget AudienceSpecialties - PediatricsProfessions - Advance Practice Nurse (APN), Non-Physician, Nurse, Physician, Physician Associate ObjectivesAt the conclusion of this activity, learners should be able to:\n1. Identify common patient and caregiver education needs related to the management of pediatric asthma\n2. Discuss how to proceed when a patient has an unclear asthma diagnosis or difficult-to-treat asthma\n3. Identify how to treat patients with recurrent pneumonia\n4. Define how to approach treating chronic cough in pediatric patients of different ages\n\nAccreditationIn support of improving patient care, Stanford Medicine is jointly accredited by the Accreditation Council for Continuing Medical Education (ACCME), the Accreditation Council for Pharmacy Education (ACPE), and the American Nurses Credentialing Center (ANCC), to provide continuing education for the healthcare team. \n\nCredit Designation \nAmerican Medical Association (AMA) \nStanford Medicine designates this Live Activity for a maximum of 1.00 A",
@@ -637,10 +620,10 @@
       "recording_url": null
     },
     {
-      "id": "e51e24a8e7089112",
-      "title": "Webinar \u2013 From financing opportunities to results: What has worked and what comes next",
+      "id": "b462cd8ae7eb7c83",
+      "title": "Webinar \u2013 Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
       "description": "Sustainable financing is essential to achieving and sustaining progress towards the elimination of onchocerciasis and other neglected tropical diseases (NTDs), particularly as the global financing landscape continues to evolve.",
-      "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--from-financing-opportunities-to-results--what-has-worked-and-what-comes-next",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/webinar--investing-together-in-the-last-mile--lessons-and-next-steps-in-ntd-financing",
       "start_datetime": "2026-12-15T13:00:00",
       "end_datetime": "2026-12-15T14:30:00",
       "timezone": "UTC",
