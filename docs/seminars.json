@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-03T06:12:55.973427Z",
+    "generated_at": "2026-12-04T06:09:35.822835Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 35,
+    "total_events": 31,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -450,40 +450,6 @@
       "recording_url": null
     },
     {
-      "id": "1cadfa05d6c2c0dc",
-      "title": "A New Era for HIV",
-      "description": null,
-      "url": "https://avac.org/event/a-new-era-for-hiv/",
-      "start_datetime": "2026-12-03T00:00:00",
-      "end_datetime": null,
-      "timezone": "America/New_York",
-      "location": "Online",
-      "organizer": "AVAC",
-      "source": "avac_events",
-      "category": "AVAC",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "740e5b28647bd14a",
-      "title": "CFAR Manuscript Writing Workshop (December 2-4)",
-      "description": "Event interval: Ongoing event\nAccessibility Contact: Jacqueline Williamson, jwilli3@uw.edu\nEvent Types: Lectures/Seminars,Workshops\nEvent sponsors: UW/Fred Hutch Center for AIDS Research\n\nThe CFAR Manuscript Writing Workshop is a hands on, intensive 3-day experience designed to support HIV/AIDS investigators in preparing their manuscripts for submission. Each day will focus on a different aspect of manuscript writing.\n\nClick here to register today!: \nhttps://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527\n\nEligibility Criteria:\nTo be eligible, you must...\n1. Be able to attend the entirety of the in-person workshop\n2. Be working on a manuscript at the time of the workshop\n3. Be involved in HIV/AIDS related research at a CFAR-affiliated institution (University of Washington, Fred Hutch, Seattle Children's, University of Hawai'i at Manoa)\n4. Be a CFAR Member: \nhttps://depts.washington.edu/cfar/get-involved/#tab-tour-2 or have applied for CFAR Membership: \nhttps://urldefense.com/v3/__https://app.smartsheet.com/b/form/68696b4286b541e1a7696ec01c1475d6__;!!K-Hz7m0Vt54!gFS9bVZ0KMX9areZkva0pjs7AC-BVDs3adpSBoXFuXBA7w3NPZxiBSPAi9DpBzVyHFDYUA8BH20law$ at the time of registration\n\n\nPlease submit your registration by November 4, 2026. We encourage you to register early as this event is capacity constrained. Once capacity has been reached, registrants will be placed on a waitlist. We will work to confirm your spot in a timely manner. If you are unsure whether your manuscript would be eligible, please contact Dr. Alison Roxby (aroxby@uw.edu).\n\nFor more information about this event, contact us at cfardev@uw.edu.",
-      "url": "https://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527",
-      "start_datetime": "2026-12-03T17:30:00",
-      "end_datetime": "2026-12-03T23:30:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Fred Hutch Cancer Center, South Lake Union Campus, Seattle, WA, Room details will be provided to registered participants",
-      "organizer": null,
-      "source": "uw_cfar",
-      "category": "Fred Hutch Center for AIDS Research (CFAR)",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "a3cb2fe1b9f1122f",
       "title": "Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson",
       "description": "About the event: This presentation with Dr. Ruth Gibson focuses on maritime issues and models of disruptions and blockades, examining cascading humanitarian impacts on food security, energy access, and maternal and child health. The presentation will feature collective work by Stanford Nenya (see the open-access educational model of maritime disruptions of oil shipments using open access data here), Stanford Model to World Lab in their proof-of-concept frontier AI-world modeling of maritime disruptions (see the energy observatory online here - built by Stanford Professor Jose Blanchet and Stanford doctoral candidate Khizar Qureshi using internal Stanford maritime and trade data), and Ray Powell, founding director of SeaLight, a not-for-profit on maritime issues in the Indo-Pacific, who will also moderate the session. We will discuss how interruptions to critical sea lanes can produce widespread human consequences. This session will also discuss the Lancet Series on Foreign Policy and Global Health in an Era of Geopolitical Crisis, which will be announced as a published comment in the Lancet on December 2nd, in advance of this CISAC presentation on December 3rd. \n\nAbout the speaker: Dr. Ruth Gibson is a Visiting Scholar at the Center for Innovation in Global Health, Affiliated Scholar at CISAC and the Founding Executive Director of the Stanford Geopolitical Human Impact Research Lab\u2014the first research initiative at Stanford University dedicated to examining how geopolitical decisions shape human lives, with particular attention to children. Based in the Department of Pediatrics at the Stanford School of Medicine, the Initiative brings together health modeling, open-source intelligence, and international humanitarian law to produce rigorous, policy-relevant scholarship. She co-leads The Lancet Series on Foreign Engagement and Health in an Era of Geopolitical Crisis with Professor Gary Darmstadt. Dr. Gibson earned her PhD in geopolitical coercion and global health from",
@@ -501,23 +467,6 @@
       "recording_url": null
     },
     {
-      "id": "e6f0e18f57d88b4f",
-      "title": "CFAR Seminar with Dr. Priscilla Hsue",
-      "description": "Event interval: Single day event\nOnline Meeting Link: https://washington.zoom.us/meeting/register/4398xTkSRSicLrkE6HK7hw\nAccessibility Contact: g0201@uw.edu\nEvent Types: Lectures/Seminars\n\nREGISTER NOW!\nRegister via this link for virtual attendance: \nZoom registration: \nhttps://washington.zoom.us/meeting/register/4398xTkSRSicLrkE6HK7hw\n\n--------------------------------------------------------------------------------\n\nSeminar Speaker: Priscilla Hsue, FACC, FAHA\nTalk title: \u201cImmunomodulation and Cardiovascular Disease: Lessons learned from HIV and COVID-19\u201d\nBio:\nDr. Priscilla Hsue, FACC, FAHA completed her medical school, residency and cardiology fellowship at the University of California-San Francisco, where she joined the faculty in 2002 and was the Chief of Cardiology at Zuckerberg San Francisco General Hospital at UCSF since 2020 where she founded the HIV Cardiology Clinic and co-directed the UCSF Center for Vascular Excellence. In July 2024 she became Chief of Cardiology at UCLA, holds the Chizuko and Nobuyuki Kawata Chair in Cardiology, and is Professor of Medicine at the David Geffen School of Medicine at UCLA. \nDr. Hsue\u2019s research interest is in the pathogenesis, clinical manifestations, and treatment of cardiovascular disease in the setting of infectious disease with a focus on HIV-associated inflammation and atherosclerosis.  Throughout her career, she has developed multidisciplinary research collaborations and oversees a portfolio of clinical and translational studies in the U.S. and internationally.  She has had extensive experience in leading both single center and multicenter clinical trials using cardiometabolic, anti-inflammatory, immunomodulatory interventions, and polypill in the setting of atherosclerosis, HIV, rheumatoid arthritis, COVID-19, and heart failure.  Recently, she has started global work to evaluate the cardiopulmonary sequelae of TB infection at the Uganda Heart Institute.  Since 2005, she has been a continuous recipient of NIH funding ",
-      "url": "https://washington.zoom.us/meeting/register/4398xTkSRSicLrkE6HK7hw",
-      "start_datetime": "2026-12-04T00:00:00",
-      "end_datetime": "2026-12-04T01:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "uw_cfar",
-      "category": "Fred Hutch Center for AIDS Research (CFAR)",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "b9f66cda1216e679",
       "title": "CFAR Manuscript Writing Workshop (December 2-4)",
       "description": "Event interval: Ongoing event\nAccessibility Contact: Jacqueline Williamson, jwilli3@uw.edu\nEvent Types: Lectures/Seminars,Workshops\nEvent sponsors: UW/Fred Hutch Center for AIDS Research\n\nThe CFAR Manuscript Writing Workshop is a hands on, intensive 3-day experience designed to support HIV/AIDS investigators in preparing their manuscripts for submission. Each day will focus on a different aspect of manuscript writing.\n\nClick here to register today!: \nhttps://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527\n\nEligibility Criteria:\nTo be eligible, you must...\n1. Be able to attend the entirety of the in-person workshop\n2. Be working on a manuscript at the time of the workshop\n3. Be involved in HIV/AIDS related research at a CFAR-affiliated institution (University of Washington, Fred Hutch, Seattle Children's, University of Hawai'i at Manoa)\n4. Be a CFAR Member: \nhttps://depts.washington.edu/cfar/get-involved/#tab-tour-2 or have applied for CFAR Membership: \nhttps://urldefense.com/v3/__https://app.smartsheet.com/b/form/68696b4286b541e1a7696ec01c1475d6__;!!K-Hz7m0Vt54!gFS9bVZ0KMX9areZkva0pjs7AC-BVDs3adpSBoXFuXBA7w3NPZxiBSPAi9DpBzVyHFDYUA8BH20law$ at the time of registration\n\n\nPlease submit your registration by November 4, 2026. We encourage you to register early as this event is capacity constrained. Once capacity has been reached, registrants will be placed on a waitlist. We will work to confirm your spot in a timely manner. If you are unsure whether your manuscript would be eligible, please contact Dr. Alison Roxby (aroxby@uw.edu).\n\nFor more information about this event, contact us at cfardev@uw.edu.",
@@ -529,23 +478,6 @@
       "organizer": null,
       "source": "uw_cfar",
       "category": "Fred Hutch Center for AIDS Research (CFAR)",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "cf963043ffd0bcd9",
-      "title": "Extraordinary Meeting of the Strategic Advisory Group of Experts (SAGE) on Immunization 8 December 2026",
-      "description": "This extraordinary virtual meeting of the Strategic Advisory Group of Experts on Immunization (SAGE) is taking place on 8 December 2026.",
-      "url": "https://www.who.int/news-room/events/detail/2026/12/08/default-calendar/extraordinary-meeting-of-the-strategic-advisory-group-of-experts-(sage)-on-immunization-8-december-2026",
-      "start_datetime": "2026-12-08T00:00:00",
-      "end_datetime": "2026-12-09T00:00:00",
-      "timezone": "UTC",
-      "location": "Online/Geneva",
-      "organizer": "World Health Organization",
-      "source": "who_events",
-      "category": "WHO",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
