@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-04T06:09:35.822835Z",
+    "generated_at": "2026-12-05T06:08:56.132085Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
@@ -467,23 +467,6 @@
       "recording_url": null
     },
     {
-      "id": "b9f66cda1216e679",
-      "title": "CFAR Manuscript Writing Workshop (December 2-4)",
-      "description": "Event interval: Ongoing event\nAccessibility Contact: Jacqueline Williamson, jwilli3@uw.edu\nEvent Types: Lectures/Seminars,Workshops\nEvent sponsors: UW/Fred Hutch Center for AIDS Research\n\nThe CFAR Manuscript Writing Workshop is a hands on, intensive 3-day experience designed to support HIV/AIDS investigators in preparing their manuscripts for submission. Each day will focus on a different aspect of manuscript writing.\n\nClick here to register today!: \nhttps://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527\n\nEligibility Criteria:\nTo be eligible, you must...\n1. Be able to attend the entirety of the in-person workshop\n2. Be working on a manuscript at the time of the workshop\n3. Be involved in HIV/AIDS related research at a CFAR-affiliated institution (University of Washington, Fred Hutch, Seattle Children's, University of Hawai'i at Manoa)\n4. Be a CFAR Member: \nhttps://depts.washington.edu/cfar/get-involved/#tab-tour-2 or have applied for CFAR Membership: \nhttps://urldefense.com/v3/__https://app.smartsheet.com/b/form/68696b4286b541e1a7696ec01c1475d6__;!!K-Hz7m0Vt54!gFS9bVZ0KMX9areZkva0pjs7AC-BVDs3adpSBoXFuXBA7w3NPZxiBSPAi9DpBzVyHFDYUA8BH20law$ at the time of registration\n\n\nPlease submit your registration by November 4, 2026. We encourage you to register early as this event is capacity constrained. Once capacity has been reached, registrants will be placed on a waitlist. We will work to confirm your spot in a timely manner. If you are unsure whether your manuscript would be eligible, please contact Dr. Alison Roxby (aroxby@uw.edu).\n\nFor more information about this event, contact us at cfardev@uw.edu.",
-      "url": "https://app.smartsheet.com/b/form/01a0f3907e9b7b7d8ed371c997fca527",
-      "start_datetime": "2026-12-04T17:30:00",
-      "end_datetime": "2026-12-04T23:30:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Fred Hutch Cancer Center, South Lake Union Campus, Seattle, WA, Room details will be provided to registered participants",
-      "organizer": null,
-      "source": "uw_cfar",
-      "category": "Fred Hutch Center for AIDS Research (CFAR)",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "374e352e29346d9a",
       "title": "Understanding Anal Pleasure and Health: There\u2019s Always More to Know",
       "description": null,
@@ -541,6 +524,23 @@
       "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/technical-consultation-on-mers-cov-vaccination-in-camels-as-a-one-health-intervention",
       "start_datetime": "2026-12-14T00:00:00",
       "end_datetime": "2027-01-16T00:00:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "0eb1290bfa4fc7b4",
+      "title": "Webinar: Measuring health services outcomes in humanitarian settings",
+      "description": "The webinar will introduce the World Health Organization's (WHO) new framework for monitoring and evaluating sexual, reproductive, maternal, newborn, child and adolescent health services and outcomes in acute and protracted humanitarian crises. The framework provides a standard set of indicators to help governments and humanitarian partners track service readiness, use, coverage and health outcomes. Speakers will discuss how to apply the framework, align data collection with national reporting systems, and use the findings to guide programme decisions and strengthen accountability to affected populations.\r\n\r\nSpeakers include:\r\n\r\nIanthe Andrea King \u2014 Technical Officer, Global Health Cluster, WHO Headquarters\r\nJenny Cresswell \u2014 Scientist, WHO Headquarters\r\nMathias Gakwerere \u2014 Humanitarian Technical Specialist, UNFPA East and Southern Africa Region\r\nHannah Tappis \u2014 Principal Technical Advisor, Jhpiego, and Associate, Johns Hopkins Center for Humanitarian Health\r\nCatrin Schulte-Hillen \u2014 Sexual and Reproductive Health in Emergencies Specialist, UNFPA",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/14/default-calendar/webinar--measuring-health-services-outcomes-in-humanitarian-settings",
+      "start_datetime": "2026-12-14T13:00:00",
+      "end_datetime": "2026-12-14T14:00:00",
       "timezone": "UTC",
       "location": "Online/Geneva",
       "organizer": "World Health Organization",
