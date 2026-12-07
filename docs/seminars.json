@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-06T06:08:47.649475Z",
+    "generated_at": "2026-12-07T06:14:07.185812Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 32,
+    "total_events": 31,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -58,23 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "d803dff97c7d06a2",
-      "title": "IDWeek 2026: Clinical Takeaways, Hot Takes and Regular Bananas",
-      "description": "[Podcast: Let's Talk ID] Duration: 2277\n\nLive from ID Week 2026, Let&apos;s Talk ID hosts Drs. Buddy Creech, Kelly Cawcutt and Paul Sax share their biggest clinical takeaways and hot takes from the meeting. They discuss new developments in antifungal treatments, NTM, hospital-onset sepsis, influenza and measles, along with evolving approaches to antibiotic treatment.",
-      "url": "https://www.buzzsprout.com/2019912/episodes/20086286-idweek-2026-clinical-takeaways-hot-takes-and-regular-bananas.mp3",
-      "start_datetime": "2026-11-07T00:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "Let's Talk ID",
-      "source": "idsa_podcast",
-      "category": "Podcast - IDSA",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "b562f58b4918698d",
       "title": "TWiV 1373: Challenging Dengue and RIGging Flu",
