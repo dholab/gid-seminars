@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-07T06:14:07.185812Z",
+    "generated_at": "2026-12-08T06:09:34.408259Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
@@ -46,6 +46,7 @@
       "Lecture/Presentation/Talk",
       "Modelling",
       "Other",
+      "PhD Defense",
       "Podcast - IDSA",
       "Podcast - TWiV",
       "TEPHI",
@@ -58,23 +59,6 @@
     ]
   },
   "events": [
-    {
-      "id": "b562f58b4918698d",
-      "title": "TWiV 1373: Challenging Dengue and RIGging Flu",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains results of a dengue virus human challenge which reveals that preexisting immunity shapes viral replication and broadly protective responses, and how influenza virus antagonizes self-sensing by RIG-I to enhance viral replication. Hosts:&nbsp; Vincent Racaniello , Alan Dove , Kathy Spindler , and Brianne Barker Click arrow to play Download TWiV 1373 (66 MB .mp3, 110 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 3:05 Democratic doctors win big in 2026 midterm elections (CIDRAP) 4:31 Florida\u2019s dengue total jumps to 485 (CIDRAP) 7:19 Dengue virus human challenge study (Sci Transl Med) 8:48 Influenza virus and self sensing of host by RIG-I (Cell Rep) 55:05 Letters read on TWiV 1373 1:24:47 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:38:04 Brianne &#8211; Five Science-Backed Benefits of &#8216;grandma hobbies&#8217; Kathy &#8211; Bird of the Week from Ben Tonelli Alan &#8211; The Dark Frontier , by Jeffrey Marlow Vincent &#8211; Where Do Photons Actually Go When You Turn Off The Light ? Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1373: Challenging Dengue and RIGging Flu first appeared on This Week in Virology .",
-      "url": "https://www.microbe.tv/twiv/twiv-1373/",
-      "start_datetime": "2026-11-08T05:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "This Week in Virology",
-      "source": "twiv_podcast",
-      "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "47be8dd19a2912a3",
       "title": "ENT Experts Up Close: Updates in Parotid Masses and Sinonasal Malignancies",
@@ -435,7 +419,7 @@
     {
       "id": "939413ddd1a4a13d",
       "title": "TWiV 1380: Clinical Update with Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello&nbsp;are dismayed by the dramatic reduction in HBV vaccines administered at birth, how viral loads correlated with the development of cancer from human papillomavirus, the global dengue disease burden, and the consequence of discarding the rotavirus vaccine recommendation before Dr. Griffin deep dives into recent statistics Ebola, RSV, influenza, SARS-CoV-2 infections and measles, the 4 measles associated death in Wisconsin, effects of nonmedical measles vaccines exemptions, inability of the CDC to recommend the definition of a measles associated death and how it may impact medical care for pregnant individuals and infants, launching of biologics including monoclonal antibodies and two vaccines against Bundibugyo Ebola virus, real-world outcomes of cytokine-modulating treatmentstrategies in severe COVID-19 pneumonia, and efficacy and safety of rivaroxaban, colchicine, and famotidine\u2013loratadine and nirmatrelvir\u2013ritonavir for post-COVID-19 treatments. Click arrow to play Download&nbsp; TWiV 1380 (30 MB .mp3, 50 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Hepatitis B Birth Dose Vaccination in the United States, January 2018\u2013June 2026 (NEJM) Longitudinal viral load trajectories predict cervical lesion risk in women with persistent human papillomavirus infection: A prospective cohort study (Int J of the American Cancer Society) E",
+      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello&nbsp;are dismayed by the dramatic reduction in HBV vaccines administered at birth, how viral loads correlated with the development of cancer from human papillomavirus, the global dengue disease burden, and the consequence of discarding the rotavirus vaccine recommendation before Dr. Griffin deep dives into recent statistics Ebola, RSV, influenza, SARS-CoV-2 infections and measles, the 4 measles associated death in Wisconsin, effects of nonmedical measles vaccines exemptions, inability of the CDC to recommend the definition of a measles associated death and how it may impact medical care for pregnant individuals and infants, launching of biologics including monoclonal antibodies and two vaccines against Bundibugyo Ebola virus, real-world outcomes of cytokine-modulating treatmentstrategies in severe COVID-19 pneumonia, and efficacy and safety of rivaroxaban, colchicine, and famotidine\u2013loratadine and nirmatrelvir\u2013ritonavir for post-COVID-19 treatments. Click arrow to play Download&nbsp; TWiV 1380 (30 MB .mp3, 50 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Hepatitis B Birth Dose Vaccination in the United States, January 2018\u2013June 2026 (NEJM) 1:57 Longitudinal viral load trajectories predict cervical lesion risk in women with persistent human papillomavirus infection: A prospective cohort study (Int J of the American Cancer Socie",
       "url": "https://www.microbe.tv/twiv/twiv-1380/",
       "start_datetime": "2026-12-05T18:32:59",
       "end_datetime": null,
@@ -452,7 +436,7 @@
     {
       "id": "073a470bfa3233ac",
       "title": "TWiV 1381: One Small Step for a Prion, One Giant Leap for Virus Kind",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains evidence that giant viruses are typical viruses that evolved from smaller ones via accretion of genes recruited from the hosts, and that prion strains are a mixture of different structures, and crossing a species barrier involves conformational selection or adaptation, leading to a new strain. . Hosts:&nbsp; Vincent Racaniello , Alan Dove , Rich Condit , and Brianne Barker Click arrow to play Download TWiV 1381 (64 MB .mp3, 106 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV In Rohingya refugee camps in Bangladesh, 20% of adults have hepatitis C (Science) What the World\u2019s Richest Man Did to the World\u2019s Poorest Children (NY Times) Why are some viruses giant ? (PNAS) Prion structure regulates species barrier (PNAS) Letters read on TWiV 1381 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week Brianne &#8211; Sleep Over Study from Know It All by Victoria Groce Rich &#8211; PBS Horizons: Exploring the science of keeping your mind sharp as you age ; Brain Care Score ; Brain Care Score Worksheet Alan &#8211; Deep Work , by Cal Newport Vincent &#8211; Sully Had 212 Seconds. Could He Have Reached a Runway? Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1381: One Small Step for a Prion, One Giant Leap for Virus Kind first app",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains evidence that giant viruses are typical viruses that evolved from smaller ones via accretion of genes recruited from the hosts, and that prion strains are a mixture of different structures, and crossing a species barrier involves conformational selection or adaptation, leading to a new strain. . Hosts:&nbsp; Vincent Racaniello , Alan Dove , Rich Condit , and Brianne Barker Click arrow to play Download TWiV 1381 (64 MB .mp3, 106 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 1:32 In Rohingya refugee camps in Bangladesh, 20% of adults have hepatitis C (Science) 2:53 What the World\u2019s Richest Man Did to the World\u2019s Poorest Children (NY Times) 5:40 Why are some viruses giant ? (PNAS) 10:54 Prion structure regulates species barrier (PNAS) 51:33 Letters read on TWiV 1381 13:81 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:30:23 Brianne &#8211; Sleep Over Study from Know It All by Victoria Groce Rich &#8211; PBS Horizons: Exploring the science of keeping your mind sharp as you age ; Brain Care Score ; Brain Care Score Worksheet Alan &#8211; Deep Work , by Cal Newport Vincent &#8211; Sully Had 212 Seconds. Could He Have Reached a Runway? Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1381: One Smal",
       "url": "https://www.microbe.tv/twiv/twiv-1381/",
       "start_datetime": "2026-12-06T05:00:00",
       "end_datetime": null,
@@ -478,6 +462,23 @@
       "organizer": "AVAC",
       "source": "avac_events",
       "category": "AVAC",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "7ca9c9864906f0b4",
+      "title": "PhD Dissertation Defense: William Yu",
+      "description": "Title:  Towards Precision Targeting of Osteoarthritis: Defining immune biomarkers and mechanosensitive targets\n\nAbstract: Osteoarthritis (OA) is a heterogeneous disease with pathology spanning systemic, tissue, and cellular scales. Conventional measures of disease severity provide limited insight into this underlying biological complexity, presenting a challenge for the development of targeted therapies. In this work, I adopt a multiscale approach to investigate three dimensions of OA biology: systemic immunity, the joint immune microenvironment, and the mechanical regulation of inflammation in chondrocyte function.\nFirst, using single-cell mass cytometry, I characterize changes in circulating immune populations in patients undergoing platelet-rich plasma (PRP) treatment for knee OA, identifying changes in natural killer (NK) cell abundance as a potential marker of responsive clinical improvement. Next, through matched immunophenotyping of peripheral blood and synovial fluid from patients with end-stage OA, I identify distinct immune cell compositions and inflammatory profiles within the joint, highlighting the heterogeneity at the local microenvironment and potential stratification strategies. Finally, I examine matrix stress relaxation as an additional player that modulates the immune cell- chondrocyte cross talk in the joint microenvironment.\nTogether, these studies advance our understanding of the systemic, local, and mechanobiological processes underlying inflammation in OA and identify potential avenues for modulating inflammation, stratifying patients and predicting treatment response.",
+      "url": "https://events.stanford.edu/event/phd-dissertation-defense-william-yu",
+      "start_datetime": "2026-12-09T19:00:00",
+      "end_datetime": "2026-12-09T20:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "AllenX 101X",
+      "organizer": null,
+      "source": "stanford_virtual",
+      "category": "PhD Defense",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
