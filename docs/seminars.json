@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-08T06:09:34.408259Z",
+    "generated_at": "2026-12-09T06:11:01.698189Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
@@ -451,23 +451,6 @@
       "recording_url": null
     },
     {
-      "id": "374e352e29346d9a",
-      "title": "Understanding Anal Pleasure and Health: There\u2019s Always More to Know",
-      "description": null,
-      "url": "https://avac.org/event/understanding-anal-pleasure-and-health-always-more-to-know/",
-      "start_datetime": "2026-12-09T00:00:00",
-      "end_datetime": null,
-      "timezone": "America/New_York",
-      "location": "Online",
-      "organizer": "AVAC",
-      "source": "avac_events",
-      "category": "AVAC",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "7ca9c9864906f0b4",
       "title": "PhD Dissertation Defense: William Yu",
       "description": "Title:  Towards Precision Targeting of Osteoarthritis: Defining immune biomarkers and mechanosensitive targets\n\nAbstract: Osteoarthritis (OA) is a heterogeneous disease with pathology spanning systemic, tissue, and cellular scales. Conventional measures of disease severity provide limited insight into this underlying biological complexity, presenting a challenge for the development of targeted therapies. In this work, I adopt a multiscale approach to investigate three dimensions of OA biology: systemic immunity, the joint immune microenvironment, and the mechanical regulation of inflammation in chondrocyte function.\nFirst, using single-cell mass cytometry, I characterize changes in circulating immune populations in patients undergoing platelet-rich plasma (PRP) treatment for knee OA, identifying changes in natural killer (NK) cell abundance as a potential marker of responsive clinical improvement. Next, through matched immunophenotyping of peripheral blood and synovial fluid from patients with end-stage OA, I identify distinct immune cell compositions and inflammatory profiles within the joint, highlighting the heterogeneity at the local microenvironment and potential stratification strategies. Finally, I examine matrix stress relaxation as an additional player that modulates the immune cell- chondrocyte cross talk in the joint microenvironment.\nTogether, these studies advance our understanding of the systemic, local, and mechanobiological processes underlying inflammation in OA and identify potential avenues for modulating inflammation, stratifying patients and predicting treatment response.",
@@ -530,6 +513,23 @@
       "organizer": "World Health Organization",
       "source": "who_events",
       "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "2b4bad7353e663c4",
+      "title": "Shaping the Future of HIV Cure Research in Africa: The Official Launch of the HIV CUREiculum",
+      "description": null,
+      "url": "https://avac.org/event/shaping-future-of-hiv-cure-research-in-africa/",
+      "start_datetime": "2026-12-14T00:00:00",
+      "end_datetime": null,
+      "timezone": "America/New_York",
+      "location": null,
+      "organizer": "AVAC",
+      "source": "avac_events",
+      "category": "AVAC",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
