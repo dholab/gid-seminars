@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-10T06:11:45.159828Z",
+    "generated_at": "2026-12-11T06:11:11.833422Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 32,
+    "total_events": 33,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -59,23 +59,6 @@
     ]
   },
   "events": [
-    {
-      "id": "47be8dd19a2912a3",
-      "title": "ENT Experts Up Close: Updates in Parotid Masses and Sinonasal Malignancies",
-      "description": "OverviewThis one-hour CME activity offers a concise, evidence-based update on the evaluation, diagnosis, and management of parotid masses and sinonasal malignancies. Topics cover contemporary imaging, pathology interpretation, surgical approaches, as well as adjuvant and systemic therapies. The session emphasizes multidisciplinary decision-making, functional outcomes (including facial nerve preservation and skull base considerations), survivorship, and select endoscopic and minimally invasive techniques. Attendees will leave with useful takeaways to support clinical decision-making, streamline referrals, and stay current on evolving treatment options and clinical trials.\n\nRegistrationRegistration for all practitioners - free\n\nTo register for this activity, please click HERE.\n\nCreditsAMA PRA Category 1 Credits\u2122 (1.00 hours), Non-Physician Participation Credit (1.00 hours)\n\nTarget AudienceSpecialties - Allergy, Immunology, and Rheumatology, Otolaryngology (ENT)Professions - Advance Practice Nurse (APN), Fellow/Resident, Non-Physician, Nurse, Physician, Registered Nurse (RN)\n ObjectivesAt the conclusion of this activity, learners should be able to:\n1. Describe types of molecular testing available for parotid masses \n2. Review the contraindications and indications for parotidectomy\n3. Identify updates in diagnostic workup and staging criteria for sinonasal malignancies\n4. Describe emerging systemic therapies and active clinical trials relevant to sinonasal cancer management\n\nAccreditationIn support of improving patient care, Stanford Medicine is jointly accredited by the Accreditation Council for Continuing Medical Education (ACCME), the Accreditation Council for Pharmacy Education (ACPE), and the American Nurses Credentialing Center (ANCC), to provide continuing education for the healthcare team. \n \nCredit Designation \nAmerican Medical Association (AMA) \nStanford Medicine designates this Live Activity for a maximum of 1.00 AMA PRA Category 1 CreditsTM.  Physicians shou",
-      "url": "https://events.stanford.edu/event/ent-experts-up-close-updates-in-parotid-masses-and-sinonasal-malignancies",
-      "start_datetime": "2026-11-10T20:00:00",
-      "end_datetime": "2026-11-10T21:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "stanford_virtual",
-      "category": "Class/Seminar",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "3fc2ea15387649ca",
       "title": "Negotiating Childhood: French Colonialism and African Children in Senegal - Kelly Duke Bryant",
@@ -553,6 +536,23 @@
       "recording_url": null
     },
     {
+      "id": "0588815912afe43b",
+      "title": "Extraordinary Meeting of the Strategic Advisory Group of Experts (SAGE) on Immunization - 15 December 2026",
+      "description": "The meeting will be convened to assess the new evidence on the cross-protection conferred by Ervebo\u00ae against Bundibugyo virus disease. SAGE will consider the implications of this evidence and provide advice to WHO on the potential use of Ervebo\u00ae in response to the ongoing BDBV outbreak, both as a programmatic intervention and within research settings.",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/15/default-calendar/extraordinary-meeting-of-the-strategic-advisory-group-of-experts-(sage)-on-immunization---15-december-2026",
+      "start_datetime": "2026-12-15T12:00:00",
+      "end_datetime": "2026-12-15T16:00:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
       "id": "b462cd8ae7eb7c83",
       "title": "Webinar \u2013 Investing Together in the Last Mile: Lessons and Next Steps in NTD Financing",
       "description": "Sustainable financing is essential to achieving and sustaining progress towards the elimination of onchocerciasis and other neglected tropical diseases (NTDs), particularly as the global financing landscape continues to evolve.",
@@ -576,6 +576,23 @@
       "url": "https://www.who.int/news-room/events/detail/2026/12/16/default-calendar/who-global-civil-society-listening-session-on-ending-the-epidemics-of-hiv--tb--viral-hepatitis-and-stis",
       "start_datetime": "2026-12-16T11:00:00",
       "end_datetime": "2026-12-16T12:30:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "4b7091ad221da14e",
+      "title": "WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibugyo virus disease (BVD): what WHO\u2019s updated recommendations mean for countries",
+      "description": "Following its third meeting on 17 November 2026, the International Health Regulations (2005)(IHR) Emergency Committee advised the WHO Director-General that the BVD outbreak in DRC continued to constitute a public health emergency of international concern (PHEIC) and offered its advice on the proposed temporary recommendations to States Parties. This webinar will provide an overview of the States Parties risk grouping, related temporary recommendations, and considerations for their implementation.",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/17/default-calendar/who-health-emergencies-epi-win-webinar-epidemic-of-ebola-bundibugyo-virus-disease-(bvd)-what-who-s-updated-recommendations-mean-for-countries",
+      "start_datetime": "2026-12-17T12:00:00",
+      "end_datetime": "2026-12-17T13:00:00",
       "timezone": "UTC",
       "location": "Online/Geneva",
       "organizer": "World Health Organization",
