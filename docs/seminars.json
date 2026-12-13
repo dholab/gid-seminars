@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-12T06:10:21.566140Z",
+    "generated_at": "2026-12-13T06:10:36.622014Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 30,
+    "total_events": 31,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -422,6 +422,23 @@
       "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello are alarmed by the number of respiratory infections being reported as \u201cmystery virus\u201d, consequences of Elon Musk\u2019s actions dismantling US participation in international public health, fatality from tick borne allergies, misinformation about the healthiness of consuming raw milk, the continued undermining of the measles vaccine and expansion of the outbreak in the US, before Dr. Griffin deep dives into recent statistics on Ebola, RSV, influenza, SARS-CoV-2 infections and measles, rise of a new variant of SARS-CoV-2, when to use nirmatrelvir-Rrtonavir for treatment of acute COVID-19 and characterizing long COVID Symptoms in early childhood. Click arrow to play Download TWiV 1382 (36 MB .mp3, 60 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Yes, everyone is sick. But the \u2018mystery virus\u2019 isn\u2019t as scary as you think (CNN) What the World\u2019s Richest Man Did to the World\u2019s Poorest Children (NY Times) Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak (CIDRAP) Fatal Anaphylaxis from Occult Alpha-Gal Allergy (NEJM) \u2018Not like any other allergy\u2019: As alpha-gal cases rise , researchers work to understand the tick-borne enigma (CIDRAP) Udder nonsense : Social media is full of cow pies when it comes to raw milk (CIDRAP) Brief report : Low accuracy of videos about unpasteurized milk on TikTok and Instagram (PLoS Digita",
       "url": "https://www.microbe.tv/twiv/twiv-1382/",
       "start_datetime": "2026-12-12T05:00:00",
+      "end_datetime": null,
+      "timezone": "UTC",
+      "location": "Podcast",
+      "organizer": "This Week in Virology",
+      "source": "twiv_podcast",
+      "category": "Podcast - TWiV",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "c4edb2ee1f7ee0f3",
+      "title": "TWiV 1383: Driving Down Dengue and Scaling Andes Virus",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the effects of city-wide deployment of Wolbachia-containing mosquites on dengue incidence, and hidden diversity of Andes virus in Chile revealed by genomic surveillance. . Hosts: Vincent Racaniello , Alan Dove , Rich Condit , and Kathy Spindler Click arrow to play Download TWiV 1383 (67 MB .mp3, 112 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV Court declines to block school vaccine requirements (Scotusblog) 700,000 deaths from 1977 flu pandemic is wrong (Science) Dengue control with Wolbachia in Indonesia (Nat Med) Genomic surveillance of Andes virus (Nat Comm) Letters read on TWiV 1383 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week Kathy &#8211; Nancy Grace Roman Nancy Grace Roman telescope First images Nancy Grace Roman papers AIP digitization of a collection relating to prominent women in physics Rich &#8211; Some Scientists Have \u2018Magic Hands\u2019 in the Lab. This A.I. Is Learning Why. by Carl Zimmer ; Transfyr Alan &#8211; The Linux Command Line free eBook Vincent &#8211; The End of Everything by Katie Mack Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first appeared on This Week in Virology .",
+      "url": "https://www.microbe.tv/twiv/twiv-1383/",
+      "start_datetime": "2026-12-13T05:00:00",
       "end_datetime": null,
       "timezone": "UTC",
       "location": "Podcast",
