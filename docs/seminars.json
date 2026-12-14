@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-13T06:10:36.622014Z",
+    "generated_at": "2026-12-14T06:15:38.488409Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 31,
+    "total_events": 30,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -59,23 +59,6 @@
     ]
   },
   "events": [
-    {
-      "id": "3af0c8677d2e1a0a",
-      "title": "TWiV 1374: Clinical Update with Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello discuss the identification of a type 1 poliovirus outbreak in Syria, the loss of US measles elimination status, use of the influenza vaccine against melanoma, death in Florida from dengue virus infection and return of the virus to the US, wider use of the Ebola ERVEBO vaccine, before Dr. Griffin deep dives into recent statistics on RSV, influenza, SARS-CoV-2 infections and measles, the FDA-approved package inserts for the RSV biologic products, and the magnitude and durability of the immune response following administration of the COVID-19 vaccine in children. Click arrow to play Download&nbsp; TWiV 1374 (36 MB .mp3, 59 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Syrian Arab Republic launches coordinated public health response following poliovirus detection in Deir Ezzor (WHO) 3:53 The U.S. Has Lost Its Measles-Elimination Status, Data Suggests (NY Times) 6:19 Intralesional Influenza Vaccine for the Treatment of Stage I-IV Melanoma (Clinical Trials.gov) 501 Phase 1b trial of intratumoral administration of the seasonal influenza vaccine in patients with melanoma (BMJ Journals: Journal for ImmunoTherapy of Cancer) 7:10 Why the simple flu shot could be a surprise weapon against cancer (Washington Post) 10:56 Dengue (WHO: Dengue) Her Death From Dengue May Signal That the Disease Is Here to Stay (NY Times) 12:54 Why H5N1 in mink ",
-      "url": "https://www.microbe.tv/twiv/twiv-1374/",
-      "start_datetime": "2026-11-14T05:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "This Week in Virology",
-      "source": "twiv_podcast",
-      "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "9dec2b4e3eb07ee1",
       "title": "TWiV 1375: One Virus is Not Enough",
@@ -419,7 +402,7 @@
     {
       "id": "9f4030e6cccc12a0",
       "title": "TWiV 1382: Clinical Update with Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello are alarmed by the number of respiratory infections being reported as \u201cmystery virus\u201d, consequences of Elon Musk\u2019s actions dismantling US participation in international public health, fatality from tick borne allergies, misinformation about the healthiness of consuming raw milk, the continued undermining of the measles vaccine and expansion of the outbreak in the US, before Dr. Griffin deep dives into recent statistics on Ebola, RSV, influenza, SARS-CoV-2 infections and measles, rise of a new variant of SARS-CoV-2, when to use nirmatrelvir-Rrtonavir for treatment of acute COVID-19 and characterizing long COVID Symptoms in early childhood. Click arrow to play Download TWiV 1382 (36 MB .mp3, 60 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Yes, everyone is sick. But the \u2018mystery virus\u2019 isn\u2019t as scary as you think (CNN) What the World\u2019s Richest Man Did to the World\u2019s Poorest Children (NY Times) Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak (CIDRAP) Fatal Anaphylaxis from Occult Alpha-Gal Allergy (NEJM) \u2018Not like any other allergy\u2019: As alpha-gal cases rise , researchers work to understand the tick-borne enigma (CIDRAP) Udder nonsense : Social media is full of cow pies when it comes to raw milk (CIDRAP) Brief report : Low accuracy of videos about unpasteurized milk on TikTok and Instagram (PLoS Digita",
+      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello are alarmed by the number of respiratory infections being reported as \u201cmystery virus\u201d, consequences of Elon Musk\u2019s actions dismantling US participation in international public health, fatality from tick borne allergies, misinformation about the healthiness of consuming raw milk, the continued undermining of the measles vaccine and expansion of the outbreak in the US, before Dr. Griffin deep dives into recent statistics on Ebola, RSV, influenza, SARS-CoV-2 infections and measles, rise of a new variant of SARS-CoV-2, when to use nirmatrelvir-Ritonavir for treatment of acute COVID-19 and characterizing long COVID Symptoms in early childhood. Click arrow to play Download&nbsp; TWiV 1382 (36 MB .mp3, 60 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Yes, everyone is sick. But the \u2018mystery virus\u2019 isn\u2019t as scary as you think (CNN) 2:19 What the World\u2019s Richest Man Did to the World\u2019s Poorest Children (NY Times) 4:30 Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak (CIDRAP) 6:18 Fatal Anaphylaxis from Occult Alpha-Gal Allergy (NEJM) 8:06 \u2018Not like any other allergy\u2019: As alpha-gal cases rise , researchers work to understand the tick-borne enigma (CIDRAP) Udder nonsense : Social media is full of cow pies when it comes to raw milk (CIDRAP) 9:54 Brief report : Low accuracy of videos about unpasteurize",
       "url": "https://www.microbe.tv/twiv/twiv-1382/",
       "start_datetime": "2026-12-12T05:00:00",
       "end_datetime": null,
@@ -436,7 +419,7 @@
     {
       "id": "c4edb2ee1f7ee0f3",
       "title": "TWiV 1383: Driving Down Dengue and Scaling Andes Virus",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the effects of city-wide deployment of Wolbachia-containing mosquites on dengue incidence, and hidden diversity of Andes virus in Chile revealed by genomic surveillance. . Hosts: Vincent Racaniello , Alan Dove , Rich Condit , and Kathy Spindler Click arrow to play Download TWiV 1383 (67 MB .mp3, 112 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV Court declines to block school vaccine requirements (Scotusblog) 700,000 deaths from 1977 flu pandemic is wrong (Science) Dengue control with Wolbachia in Indonesia (Nat Med) Genomic surveillance of Andes virus (Nat Comm) Letters read on TWiV 1383 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week Kathy &#8211; Nancy Grace Roman Nancy Grace Roman telescope First images Nancy Grace Roman papers AIP digitization of a collection relating to prominent women in physics Rich &#8211; Some Scientists Have \u2018Magic Hands\u2019 in the Lab. This A.I. Is Learning Why. by Carl Zimmer ; Transfyr Alan &#8211; The Linux Command Line free eBook Vincent &#8211; The End of Everything by Katie Mack Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first appeared on This Week in Virology .",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the effects of city-wide deployment of Wolbachia-containing mosquitoes on dengue incidence, and hidden diversity of Andes virus in Chile revealed by genomic surveillance. . Hosts:&nbsp; Vincent Racaniello , Alan Dove , Rich Condit , and Kathy Spindler Click arrow to play Download TWiV 1383 (67 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 1:50 Court declines to block school vaccine requirements (Scotusblog) 4:39 700,000 deaths from 1977 flu pandemic is wrong (Science) 7:11 Dengue control with Wolbachia in Indonesia (Nat Med) 18:23 Genomic surveillance of Andes virus (Nat Comm) 55:00 Letters read on TWiV 1383 1:15:39 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:35:34 Kathy &#8211; Nancy Grace Roman Nancy Grace Roman telescope &nbsp;&nbsp; First images Nancy Grace Roman papers AIP digitization of a collection relating to prominent women in physics Rich &#8211; Some Scientists Have \u2018Magic Hands\u2019 in the Lab. This A.I. Is Learning Why. by Carl Zimmer ; Transfyr Alan &#8211; The Linux Command Line free eBook Vincent &#8211; The End of Everything by Katie Mack Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first appeared on This Wee",
       "url": "https://www.microbe.tv/twiv/twiv-1383/",
       "start_datetime": "2026-12-13T05:00:00",
       "end_datetime": null,
