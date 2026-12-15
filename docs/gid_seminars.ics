@@ -7,45 +7,10 @@ X-WR-CALDESC:Aggregated seminars and webinars for Global Infectious Diseas
  e research
 X-WR-CALNAME:GID Seminars
 BEGIN:VEVENT
-SUMMARY:TWiV 1375: One Virus is Not Enough
-DTSTART:20261115T050000Z
-DTEND:20261115T060000Z
-DTSTAMP:20261214T061538Z
-UID:9dec2b4e3eb07ee1@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Podcast - TWiV
-DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains how bacterio
- phages in meromictic lakes may control metabolic activities in sulfur-cycl
- ing bacteria\, and the requirement for more than one virus particle to inf
- ect a cell to suppress innate immune sensors. Hosts:&nbsp\; Vincent Racani
- ello \, Brianne Barker \, and Jolene Ramsey Click arrow to play Download T
- WiV 1375 (65 MB .mp3\, 109 min) Subscribe (free):&nbsp\; Apple Podcasts \,
- &nbsp\; RSS \,&nbsp\; email Become a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! L
- inks for this episode Support science education at MicrobeTV 4:09 Bundibug
- yo mRNA vaccine to phase 2/3 (Moderna) 8:45 Phage infections in meromictic
-  lakes (ISME J) 12:44 Purple sulfur bacteria video (Silveira lab) 21:30 Su
- pra-unitary virus infection to suppress innate sensors (Cell) 51:06 Timest
- amps by&nbsp\; Jolene Ramsey. Thanks! Picks of the Week 1:35:23 Brianne &#
- 8211\; The U.S. Has Lost Its Measles-Elimination Status\, Data Suggests Jo
- lene &#8211\; Gathering Moss: A natural and cultural history of mosses by 
- Robin Wall Kimmerer Vincent &#8211\; NEUROPSYCHOLOGY Summarized Intro musi
- c is by&nbsp\; Ronald Jenkees Send your virology questions and comments to
-  twiv@microbe.tv Content in this podcast should not be construed as medica
- l advice. The post TWiV 1375: One Virus is Not Enough first appeared on Th
- is Week in Virology .\n\nEvent URL: https://www.microbe.tv/twiv/twiv-1375/
- \n\nSource: twiv_podcast
-LOCATION:Podcast
-URL:https://www.microbe.tv/twiv/twiv-1375/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: TWiV 1375: One Virus is Not Enough
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Make a Gutsy Move for Better Health
 DTSTART;TZID=America/Los_Angeles:20261118T200000
 DTEND;TZID=America/Los_Angeles:20261118T210000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:5d0633e268402a57@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:The gut microbiome is a diverse colony of bacteria that reside
@@ -80,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:Genetics Fall 2026 Colloquium
 DTSTART;TZID=America/Chicago:20261118T213000
 DTEND;TZID=America/Chicago:20261118T223000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:a4a9d4f0d6ec6d73@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - UW-Madison
 DESCRIPTION:Bob Johnston- Johns Hopkins University. The evolution of devel
@@ -98,7 +63,7 @@ SUMMARY:Hackathon: Do you want to collaborate with the world’s first zer
  o-waste restaurant?
 DTSTART;TZID=America/Los_Angeles:20261119T000000
 DTEND;TZID=America/Los_Angeles:20261119T010000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:1f2059f21153b7b2@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Other
 DESCRIPTION:Join Chef-in-Residence Douglas McMaster and the Hill-Maini Lab
@@ -129,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:TEPHI Grand Rounds | Influenza: Past\, Present\, and Future
 DTSTART;TZID=America/Chicago:20261119T150000
 DTEND;TZID=America/Chicago:20261119T160000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:f42158d3e3668b52@gid-seminars.wnprc.wisc.edu
 CATEGORIES:TEPHI
 DESCRIPTION:\nEvent URL: https://tephi.texas.gov/events/event?id=fa34a788-
@@ -148,7 +113,7 @@ BEGIN:VEVENT
 SUMMARY:Stanford Emergency Medicine Innovation Symposium - StEMI X
 DTSTART;TZID=America/Los_Angeles:20261119T170000
 DTEND;TZID=America/Los_Angeles:20261119T220000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:745c471efeda7ff2@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:AI is reshaping diagnosis. Digital health is redefining access
@@ -189,7 +154,7 @@ SUMMARY:Evaluating the Impact of Pre-Vaccination Analgesics on Influenza V
  accine Response
 DTSTART:20261121T000000Z
 DTEND:20261121T010000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:d27ac27441753625@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2363\n\nHosts Drs. Nico Cor
@@ -214,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1376: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261121T203703Z
 DTEND:20261121T213703Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:5cdebc5de93344f8@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during the annual
@@ -252,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1377: The Brightest Teen Scientists in New Jersey
 DTSTART:20261122T050000Z
 DTEND:20261122T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:461b5b184e9a6baa@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nVincent visits Brianne at 
@@ -282,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1378: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261128T050000Z
 DTEND:20261128T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:4ea9ecd7c58e7e22@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during pediatric 
@@ -320,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1379: Gut Egoviruses and Phage Prospecting
 DTSTART:20261129T050000Z
 DTEND:20261129T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:31265f246052db86@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains an environme
@@ -358,7 +323,7 @@ SUMMARY:APACI Webinar – Current Issues and Advances in Pandemic Influenz
  a Preparedness
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:d4c523e23a82fa6e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 11:00am – 1:00pm  (Hong Kong Time)\, Onlin
@@ -379,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Human metapneumovirus (hMPV) 25 years on
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:48a9726de81672dd@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 2PM - 3.30PM  GMT\, Online webinar\n\nEvent 
@@ -398,7 +363,7 @@ BEGIN:VEVENT
 SUMMARY:Pediatric Pulmonology in the Primary Care Setting
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:49aa4c3ad75cab35@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:OverviewPediatric primary care providers play an important rol
@@ -444,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:Trigger to Target: EBV and Immune Reset in Autoimmune Disease
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:b2b9a3d87bd68151@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:Stanford Department of Medicine would like to invite all Stanf
@@ -473,7 +438,7 @@ SUMMARY:Maritime Disruptions\, Blockades\, and Cascading Humanitarian Impa
  cts | Ruth Gibson
 DTSTART;TZID=America/Los_Angeles:20261203T233000
 DTEND;TZID=America/Los_Angeles:20261204T010000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:a3cb2fe1b9f1122f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:About the event: This presentation with Dr. Ruth Gibson focuse
@@ -522,7 +487,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1380: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261205T183259Z
 DTEND:20261205T193259Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:939413ddd1a4a13d@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -561,7 +526,7 @@ SUMMARY:TWiV 1381: One Small Step for a Prion\, One Giant Leap for Virus K
  ind
 DTSTART:20261206T050000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:073a470bfa3233ac@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains evidence tha
@@ -600,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:PhD Dissertation Defense: William Yu
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:7ca9c9864906f0b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:PhD Defense
 DESCRIPTION:Title:  Towards Precision Targeting of Osteoarthritis: Definin
@@ -639,7 +604,7 @@ BEGIN:VEVENT
 SUMMARY:Challenges in Humanitarian Health: Focus on Sudan
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:29e8cbbb6721341c@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - Stanford
 DESCRIPTION:The Stanford Center for Innovation in Global Health's ongoing 
@@ -677,7 +642,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1382: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261212T050000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:9f4030e6cccc12a0@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -715,7 +680,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1383: Driving Down Dengue and Scaling Andes Virus
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:c4edb2ee1f7ee0f3@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects 
@@ -751,87 +716,11 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Technical consultation on MERS-CoV vaccination in camels as a One 
- Health intervention
-DTSTART:20261214T000000Z
-DTEND:20270116T000000Z
-DTSTAMP:20261214T061538Z
-UID:1af7fe688ea20f6d@gid-seminars.wnprc.wisc.edu
-CATEGORIES:WHO
-DESCRIPTION:\nEvent URL: https://www.who.int/news-room/events/detail/2026/
- 12/14/default-calendar/technical-consultation-on-mers-cov-vaccination-in-c
- amels-as-a-one-health-intervention\n\nSource: who_events
-LOCATION:Online/Geneva
-URL:https://www.who.int/news-room/events/detail/2026/12/14/default-calenda
- r/technical-consultation-on-mers-cov-vaccination-in-camels-as-a-one-health
- -intervention
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Technical consultation on MERS-CoV vaccination in ca
- mels as a One Health intervention
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Shaping the Future of HIV Cure Research in Africa: The Official La
- unch of the HIV CUREiculum
-DTSTART;TZID=America/New_York:20261214T000000
-DTEND;TZID=America/New_York:20261214T010000
-DTSTAMP:20261214T061538Z
-UID:2b4bad7353e663c4@gid-seminars.wnprc.wisc.edu
-CATEGORIES:AVAC
-DESCRIPTION:\nEvent URL: https://avac.org/event/shaping-future-of-hiv-cure
- -research-in-africa/\n\nSource: avac_events
-URL:https://avac.org/event/shaping-future-of-hiv-cure-research-in-africa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Shaping the Future of HIV Cure Research in Africa: T
- he Official Launch of the HIV CUREiculum
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Webinar: Measuring health services outcomes in humanitarian settin
- gs
-DTSTART:20261214T130000Z
-DTEND:20261214T140000Z
-DTSTAMP:20261214T061538Z
-UID:0eb1290bfa4fc7b4@gid-seminars.wnprc.wisc.edu
-CATEGORIES:WHO
-DESCRIPTION:The webinar will introduce the World Health Organization's (WH
- O) new framework for monitoring and evaluating sexual\, reproductive\, mat
- ernal\, newborn\, child and adolescent health services and outcomes in acu
- te and protracted humanitarian crises. The framework provides a standard s
- et of indicators to help governments and humanitarian partners track servi
- ce readiness\, use\, coverage and health outcomes. Speakers will discuss h
- ow to apply the framework\, align data collection with national reporting 
- systems\, and use the findings to guide programme decisions and strengthen
-  accountability to affected populations.\n\nSpeakers include:\n\nIanthe An
- drea King — Technical Officer\, Global Health Cluster\, WHO Headquarters
- \nJenny Cresswell — Scientist\, WHO Headquarters\nMathias Gakwerere — 
- Humanitarian Technical Specialist\, UNFPA East and Southern Africa Region
- \nHannah Tappis — Principal Technical Advisor\, Jhpiego\, and Associate
- \, Johns Hopkins Center for Humanitarian Health\nCatrin Schulte-Hillen —
-  Sexual and Reproductive Health in Emergencies Specialist\, UNFPA\n\nEvent
-  URL: https://www.who.int/news-room/events/detail/2026/12/14/default-calen
- dar/webinar--measuring-health-services-outcomes-in-humanitarian-settings\n
- \nSource: who_events
-LOCATION:Online/Geneva
-URL:https://www.who.int/news-room/events/detail/2026/12/14/default-calenda
- r/webinar--measuring-health-services-outcomes-in-humanitarian-settings
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Webinar: Measuring health services outcomes in human
- itarian settings
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Extraordinary Meeting of the Strategic Advisory Group of Experts (
  SAGE) on Immunization - 15 December 2026
 DTSTART:20261215T120000Z
 DTEND:20261215T160000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:0588815912afe43b@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:The meeting will be convened to assess the new evidence on the
@@ -858,7 +747,7 @@ SUMMARY:Webinar – Investing Together in the Last Mile: Lessons and Next
  Steps in NTD Financing
 DTSTART:20261215T130000Z
 DTEND:20261215T143000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:b462cd8ae7eb7c83@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:Sustainable financing is essential to achieving and sustaining
@@ -883,7 +772,7 @@ SUMMARY:WHO global civil society listening session on ending the epidemics
   of HIV\, TB\, viral hepatitis and STIs
 DTSTART:20261216T110000Z
 DTEND:20261216T123000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:058a6d16b50c5459@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:WHO is convening a special global civil society listening sess
@@ -911,7 +800,7 @@ SUMMARY:WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibug
  tries
 DTSTART:20261217T120000Z
 DTEND:20261217T130000Z
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:4b7091ad221da14e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:Following its third meeting on 17 November 2026\, the Internat
@@ -942,7 +831,7 @@ SUMMARY:Hot Off the Press: Updated HIV Treatment Guidelines Published Dec
  1\, 2026
 DTSTART;TZID=America/Los_Angeles:20261217T123000
 DTEND;TZID=America/Los_Angeles:20261217T133000
-DTSTAMP:20261214T061538Z
+DTSTAMP:20261215T061108Z
 UID:a955f3b44d34a3f6@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2026-clinic
