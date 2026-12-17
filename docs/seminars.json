@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-16T06:08:04.456278Z",
+    "generated_at": "2026-12-17T06:09:04.612898Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 26,
+    "total_events": 25,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -411,23 +411,6 @@
       "organizer": "This Week in Virology",
       "source": "twiv_podcast",
       "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "058a6d16b50c5459",
-      "title": "WHO global civil society listening session on ending the epidemics of HIV, TB, viral hepatitis and STIs",
-      "description": "WHO is convening a special global civil society listening session on Wednesday, 16 December 2026, from 12:00 to 13:30 CET, bringing together civil society and community representatives across HIV, tuberculosis (TB), viral hepatitis and sexually transmitted infections (STIs) for an open and inclusive dialogue with WHO.",
-      "url": "https://www.who.int/news-room/events/detail/2026/12/16/default-calendar/who-global-civil-society-listening-session-on-ending-the-epidemics-of-hiv--tb--viral-hepatitis-and-stis",
-      "start_datetime": "2026-12-16T11:00:00",
-      "end_datetime": "2026-12-16T12:30:00",
-      "timezone": "UTC",
-      "location": "Online/Geneva",
-      "organizer": "World Health Organization",
-      "source": "who_events",
-      "category": "WHO",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
