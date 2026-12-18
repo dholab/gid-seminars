@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-17T06:09:04.612898Z",
+    "generated_at": "2026-12-18T06:08:56.333628Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 25,
+    "total_events": 24,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -417,28 +417,11 @@
       "recording_url": null
     },
     {
-      "id": "4b7091ad221da14e",
-      "title": "WHO Health Emergencies EPI-WIN webinar: Epidemic of Ebola Bundibugyo virus disease (BVD): what WHO\u2019s updated recommendations mean for countries",
-      "description": "Following its third meeting on 17 November 2026, the International Health Regulations (2005)(IHR) Emergency Committee advised the WHO Director-General that the BVD outbreak in DRC continued to constitute a public health emergency of international concern (PHEIC) and offered its advice on the proposed temporary recommendations to States Parties. This webinar will provide an overview of the States Parties risk grouping, related temporary recommendations, and considerations for their implementation.",
-      "url": "https://www.who.int/news-room/events/detail/2026/12/17/default-calendar/who-health-emergencies-epi-win-webinar-epidemic-of-ebola-bundibugyo-virus-disease-(bvd)-what-who-s-updated-recommendations-mean-for-countries",
-      "start_datetime": "2026-12-17T12:00:00",
-      "end_datetime": "2026-12-17T13:00:00",
-      "timezone": "UTC",
-      "location": "Online/Geneva",
-      "organizer": "World Health Organization",
-      "source": "who_events",
-      "category": "WHO",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "a955f3b44d34a3f6",
-      "title": "Hot Off the Press: Updated HIV Treatment Guidelines Published Dec 1, 2026",
+      "id": "4af81a447786fd72",
+      "title": "Register for Webinar on Treatment Guidelines",
       "description": null,
       "url": "https://www.iasusa.org/events/webinar-2026-clinical-treatment-panel/",
-      "start_datetime": "2026-12-17T12:30:00",
+      "start_datetime": "2026-12-14T00:00:00",
       "end_datetime": null,
       "timezone": "America/Los_Angeles",
       "location": "Online",
@@ -470,7 +453,7 @@
     {
       "id": "7b981e6ce3b794d1",
       "title": "CFAR Seminar with Dr. Dan Barouch",
-      "description": "Event interval: Single day event\nOnline Meeting Link: https://washington.zoom.us/meeting/register/IJLZJkkER22oGNnutKtOig\nAccessibility Contact: g0201@uw.edu\nEvent Types: Lectures/Seminars\n\nSeminar details and talk titles TBA",
+      "description": "Event interval: Single day event\nOnline Meeting Link: https://washington.zoom.us/meeting/register/IJLZJkkER22oGNnutKtOig\nAccessibility Contact: g0201@uw.edu\nEvent Types: Lectures/Seminars\n\nREGISTER NOW!\nRegister via this link for virtual attendance:\nZoom registration: \nhttps://washington.zoom.us/meeting/register/IJLZJkkER22oGNnutKtOig\n\n--------------------------------------------------------------------------------\n\nSeminar Speaker: Dan Barouch, MD, PhD\nTalk title: \u201cOrigin and Correlates of HIV/SIV Rebound\"\nBio: Dan Barouch received his Ph.D. in immunology from Oxford University and his M.D. from Harvard Medical School. He is currently the William Bosworth Castle Professor of Medicine at Harvard Medical School, Director of the Center for Virology and Vaccine Research at Beth Israel Deaconess Medical Center, and a member of the Ragon Institute of MGH, MIT, and Harvard. His laboratory focuses on studying the immunology and pathogenesis of viral infections and developing novel vaccine and treatment strategies. His group has led the development of vaccine candidates for HIV-1, Zika, SARSCoV-2, tuberculosis, and influenza. His work contributed to the development of the Johnson & Johnson COVID-19 vaccine and the evaluation of multiple COVID-19 vaccines and therapeutics. He was elected to the American Society for Clinical Investigation in 2009, Association of American Physicians in 2013, and National Academy of Medicine in 2020, and he received the King Faisal Prize in Medicine in 2023.",
       "url": "https://washington.zoom.us/meeting/register/IJLZJkkER22oGNnutKtOig",
       "start_datetime": "2027-01-15T00:00:00",
       "end_datetime": "2027-01-15T01:00:00",
