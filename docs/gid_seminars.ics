@@ -7,94 +7,10 @@ X-WR-CALDESC:Aggregated seminars and webinars for Global Infectious Diseas
  e research
 X-WR-CALNAME:GID Seminars
 BEGIN:VEVENT
-SUMMARY:Make a Gutsy Move for Better Health
-DTSTART;TZID=America/Los_Angeles:20261118T200000
-DTEND;TZID=America/Los_Angeles:20261118T210000
-DTSTAMP:20261218T060856Z
-UID:5d0633e268402a57@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Class/Seminar
-DESCRIPTION:The gut microbiome is a diverse colony of bacteria that reside
- s in each of us. Emerging research shows these bacteria play a key role in
-  a healthy immune system. They are also associated with conditions such as
-  obesity\, diabetes\, irritable bowel syndrome\, depression\, and a variet
- y of cancers. Yet most of us don’t know much about gut health or what to
-  do to improve it.\n\nIn this noontime webinar\, you will be introduced to
-  this secret world inside each of us through evidence-based research relat
- ed to gut health. You will learn how the microbiota within the gut functio
- n\, including their role in health promotion and disease. We will discuss 
- the difference between prebiotics and probiotics and identify sources in f
- ood and supplements. We will also address the role of nutrition in support
- ing the microbiome and the practical steps you can take now to support you
- r gut health and improve your well-being.\n\nThis class will be recorded a
- nd a one-week link to the recording will be shared with all registered par
- ticipants. \n\nTo receive incentive points\, attend at least 80% of the li
- ve session or listen to the entire recording within one week.\n\nRequest d
- isability accommodations and access info.\n\nClass details are subject to 
- change.\n\nEvent URL: https://events.stanford.edu/event/make-a-gutsy-move-
- for-better-health-6555\n\nSource: stanford_virtual
-LOCATION:Online
-URL:https://events.stanford.edu/event/make-a-gutsy-move-for-better-health-
- 6555
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Make a Gutsy Move for Better Health
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Genetics Fall 2026 Colloquium
-DTSTART;TZID=America/Chicago:20261118T213000
-DTEND;TZID=America/Chicago:20261118T223000
-DTSTAMP:20261218T060856Z
-UID:a4a9d4f0d6ec6d73@gid-seminars.wnprc.wisc.edu
-CATEGORIES:University - UW-Madison
-DESCRIPTION:Bob Johnston- Johns Hopkins University. The evolution of devel
- opmental timing in laminated\, light-responsive primate retinal organoids
- \n\nCONTACT: mreck2@wisc.edu\n\n\nSource: uw_madison_seminars
-LOCATION:1441 Genetics-Biotechnology Center Building
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Genetics Fall 2026 Colloquium
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hackathon: Do you want to collaborate with the world’s first zer
- o-waste restaurant?
-DTSTART;TZID=America/Los_Angeles:20261119T000000
-DTEND;TZID=America/Los_Angeles:20261119T010000
-DTSTAMP:20261218T060856Z
-UID:1f2059f21153b7b2@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Other
-DESCRIPTION:Join Chef-in-Residence Douglas McMaster and the Hill-Maini Lab
-  at Stanford University to give an edible MOLD a new name\, a new story an
- d a new life on the plate.\n\nTHE HACKATHON\n\nNeurospora is a bright oran
- ge\, fast-growing fungus that turns waste into food. It is also a mold\, w
- hich makes it a hard sell. Student teams will rebrand it: a name\, a visua
- l identity\, and the stories and dishes that make people want a bite. Doug
- las works with teams remotely first\, then on campus in March–April 2027
- .\n\nTHE PRIZE\n\nDouglas picks the winner. The winning design is used for
-  a printed zine made with the design school community printshop\, posters
- \, and possible branding for a food product.\n\nTHE TIMELINE\n\nNov 19th -
-  Applications close\nDec 3rd - Communication Strategies Workshop with Jenn
- ifer Stonaker\nJan 10th - Official Launch\nJan 30th - Winner chosen by the
-  chef\n\nMORE INFORMATION\n\nQuestions? Please contact Alessandra Massa at
-  massaa@stanford.edu.\n\nEvent URL: https://events.stanford.edu/event/hack
- athon-neurospora\n\nSource: stanford_virtual
-LOCATION:Online
-URL:https://events.stanford.edu/event/hackathon-neurospora
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Hackathon: Do you want to collaborate with the world
- ’s first zero-waste restaurant?
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TEPHI Grand Rounds | Influenza: Past\, Present\, and Future
 DTSTART;TZID=America/Chicago:20261119T150000
 DTEND;TZID=America/Chicago:20261119T160000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:f42158d3e3668b52@gid-seminars.wnprc.wisc.edu
 CATEGORIES:TEPHI
 DESCRIPTION:\nEvent URL: https://tephi.texas.gov/events/event?id=fa34a788-
@@ -113,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:Stanford Emergency Medicine Innovation Symposium - StEMI X
 DTSTART;TZID=America/Los_Angeles:20261119T170000
 DTEND;TZID=America/Los_Angeles:20261119T220000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:745c471efeda7ff2@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:AI is reshaping diagnosis. Digital health is redefining access
@@ -154,7 +70,7 @@ SUMMARY:Evaluating the Impact of Pre-Vaccination Analgesics on Influenza V
  accine Response
 DTSTART:20261121T000000Z
 DTEND:20261121T010000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:d27ac27441753625@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2363\n\nHosts Drs. Nico Cor
@@ -179,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1376: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261121T203703Z
 DTEND:20261121T213703Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:5cdebc5de93344f8@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during the annual
@@ -217,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1377: The Brightest Teen Scientists in New Jersey
 DTSTART:20261122T050000Z
 DTEND:20261122T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:461b5b184e9a6baa@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nVincent visits Brianne at 
@@ -247,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1378: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261128T050000Z
 DTEND:20261128T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:4ea9ecd7c58e7e22@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during pediatric 
@@ -285,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1379: Gut Egoviruses and Phage Prospecting
 DTSTART:20261129T050000Z
 DTEND:20261129T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:31265f246052db86@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains an environme
@@ -323,7 +239,7 @@ SUMMARY:APACI Webinar – Current Issues and Advances in Pandemic Influenz
  a Preparedness
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:d4c523e23a82fa6e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 11:00am – 1:00pm  (Hong Kong Time)\, Onlin
@@ -344,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:Human metapneumovirus (hMPV) 25 years on
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:48a9726de81672dd@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 2PM - 3.30PM  GMT\, Online webinar\n\nEvent 
@@ -363,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:Pediatric Pulmonology in the Primary Care Setting
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:49aa4c3ad75cab35@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:OverviewPediatric primary care providers play an important rol
@@ -409,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:Trigger to Target: EBV and Immune Reset in Autoimmune Disease
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:b2b9a3d87bd68151@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:Stanford Department of Medicine would like to invite all Stanf
@@ -438,7 +354,7 @@ SUMMARY:Maritime Disruptions\, Blockades\, and Cascading Humanitarian Impa
  cts | Ruth Gibson
 DTSTART;TZID=America/Los_Angeles:20261203T233000
 DTEND;TZID=America/Los_Angeles:20261204T010000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:a3cb2fe1b9f1122f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:About the event: This presentation with Dr. Ruth Gibson focuse
@@ -487,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1380: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261205T183259Z
 DTEND:20261205T193259Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:939413ddd1a4a13d@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -526,7 +442,7 @@ SUMMARY:TWiV 1381: One Small Step for a Prion\, One Giant Leap for Virus K
  ind
 DTSTART:20261206T050000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:073a470bfa3233ac@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains evidence tha
@@ -565,7 +481,7 @@ BEGIN:VEVENT
 SUMMARY:PhD Dissertation Defense: William Yu
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:7ca9c9864906f0b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:PhD Defense
 DESCRIPTION:Title:  Towards Precision Targeting of Osteoarthritis: Definin
@@ -604,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:Challenges in Humanitarian Health: Focus on Sudan
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:29e8cbbb6721341c@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - Stanford
 DESCRIPTION:The Stanford Center for Innovation in Global Health's ongoing 
@@ -642,7 +558,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1382: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261212T050000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:9f4030e6cccc12a0@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -680,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1383: Driving Down Dengue and Scaling Andes Virus
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:c4edb2ee1f7ee0f3@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects 
@@ -719,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:Register for Webinar on Treatment Guidelines
 DTSTART;TZID=America/Los_Angeles:20261214T000000
 DTEND;TZID=America/Los_Angeles:20261214T010000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:4af81a447786fd72@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2026-clinic
@@ -733,11 +649,75 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Restarting the Clock: Valve Cultures and Antibiotic Duration After
+  Endocarditis Surgery
+DTSTART:20261219T000000Z
+DTEND:20261219T010000Z
+DTSTAMP:20261219T060742Z
+UID:edce0890e413bd0e@gid-seminars.wnprc.wisc.edu
+CATEGORIES:Podcast - IDSA
+DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2968\n\nShould a positive v
+ alve culture restart the antibiotic clock after endocarditis surgery? ID p
+ harmacists Dr. Nirjan Bhattarai and Dr. Dan Ilges join Let&apos\;s Talk ID
+  hosts Dr. Kelly Cawcutt and Dr. Nico Cortes-Penfield to share their recen
+ tly published OFID study and why the answer is probably no.\n\nEvent URL: 
+ https://www.buzzsprout.com/2019912/episodes/20295940-restarting-the-clock-
+ valve-cultures-and-antibiotic-duration-after-endocarditis-surgery.mp3\n\nS
+ ource: idsa_podcast
+LOCATION:Podcast
+URL:https://www.buzzsprout.com/2019912/episodes/20295940-restarting-the-cl
+ ock-valve-cultures-and-antibiotic-duration-after-endocarditis-surgery.mp3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Restarting the Clock: Valve Cultures and Antibiotic 
+ Duration After Endocarditis Surgery
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TWiV 1384: Clinical Update With Dr. Daniel Griffin
+DTSTART:20261219T050000Z
+DTEND:20261219T060000Z
+DTSTAMP:20261219T060742Z
+UID:d8bb51e70cedc85a@gid-seminars.wnprc.wisc.edu
+CATEGORIES:Podcast - TWiV
+DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
+ ate\, Daniel Griffin and Vincent Racaniello&nbsp\;are disheartened to lear
+ n that high pathogenicity avian flu continues to circulate on mink farms h
+ ere in the United States\, Senator Banks bill to reform vaccine compensati
+ on\, a small relief in the attack on science by Congress’ blocking of th
+ e White House’s proposal to overhaul science\, identification of zoonoti
+ c orthohantavirus and mammarenaviruses in the United States and how viruse
+ s spread from the bathroom throughout one’s household\, before Dr. Griff
+ in deep dives into recent statistics on Ebola\, RSV\, influenza\, SARS-CoV
+ -2 infections and measles\, new measles associated deaths in Ohio and Penn
+ sylvania\, return to the idea of global eradication of measles\, use of os
+ eltamivir for critically ill patients with influenza\, association of card
+ iovascular outcomes with vaccination status\, long-term symptoms\, after h
+ ospitalization for COVID-19\, and symptom burden and duration of COVID-19 
+ and influenza. Click arrow to play Download TWiV 1384 (36 MB .mp3\, 60 min
+ ) Subscribe (free): Apple Podcasts \, RSS \, email Become a&nbsp\; patron 
+ &nbsp\;of&nbsp\;TWiV! Links for this episode How Bird Flu on a Utah Mink F
+ arm Could Turn Into a Deadly ‘ Experiment’ (NY Times) Preliminary repo
+ rt on H5N1 highly pathogenic avian influenza in Utah mink \, August 2026 (
+ virological.org) US lawmakers block controversial White House science over
+ haul (Nature) Senator Banks Introduces Bill to Reform&nbsp\;Vaccine Compen
+ sation (Banks.senate.gov) Id\n\nEvent URL: https://www.microbe.tv/twiv/twi
+ v-1384/\n\nSource: twiv_podcast
+LOCATION:Podcast
+URL:https://www.microbe.tv/twiv/twiv-1384/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TWiV 1384: Clinical Update With Dr. Daniel Griffin
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Current and Emerging Treatment Options for the Management of Menta
  l Health in People With HIV
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T120000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:b5709d3df72c2b1f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-grelot
@@ -755,7 +735,7 @@ BEGIN:VEVENT
 SUMMARY:CFAR Seminar with Dr. Dan Barouch
 DTSTART;TZID=America/Los_Angeles:20270115T000000
 DTEND;TZID=America/Los_Angeles:20270115T010000
-DTSTAMP:20261218T060856Z
+DTSTAMP:20261219T060742Z
 UID:7b981e6ce3b794d1@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nOnline Meeting Link: https:/
