@@ -7,70 +7,11 @@ X-WR-CALDESC:Aggregated seminars and webinars for Global Infectious Diseas
  e research
 X-WR-CALNAME:GID Seminars
 BEGIN:VEVENT
-SUMMARY:TEPHI Grand Rounds | Influenza: Past\, Present\, and Future
-DTSTART;TZID=America/Chicago:20261119T150000
-DTEND;TZID=America/Chicago:20261119T160000
-DTSTAMP:20261219T060742Z
-UID:f42158d3e3668b52@gid-seminars.wnprc.wisc.edu
-CATEGORIES:TEPHI
-DESCRIPTION:\nEvent URL: https://tephi.texas.gov/events/event?id=fa34a788-
- 3a0f-44b2-91a2-ce93d5e69529\n\nSource: tephi_events
-LOCATION:Virtual
-URL:https://tephi.texas.gov/events/event?id=fa34a788-3a0f-44b2-91a2-ce93d5
- e69529
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: TEPHI Grand Rounds | Influenza: Past\, Present\, and
-  Future
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stanford Emergency Medicine Innovation Symposium - StEMI X
-DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T220000
-DTSTAMP:20261219T060742Z
-UID:745c471efeda7ff2@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Lecture/Presentation/Talk
-DESCRIPTION:AI is reshaping diagnosis. Digital health is redefining access
- . Acute care is evolving fast.\n\nThe Stanford Emergency Medicine Innovati
- on Symposium - StEMI X - brings together the clinicians\, technologists\, 
- operators\, investors\, and policymakers who are building what comes next.
-  StEMI X is the first and largest virtual global conference on innovation 
- in acute care.CME will be offered for attendance. Shiv Rao\, MD\, founder 
- and CEO of Abridge will offer the keynote\, joined by 30+ expert speakers 
- from around the country.\n\nSessions include:\n\nThe Augmented ED: Levelin
- g Up Your Clinical Practice with Next-Gen AI\n\nThe AI Minefield: Navigati
- ng Ethics\, Bias\, and Safety in Clinical Care\n\nSee One\, Do One\, Teach
-  One\, Prompt One: Medical Education in the AI Era\n\nCo-Pilot or Replacem
- ent? Reclaiming the Physician’s Role in the Age of AI\n\nYear in Review:
-  Top 10 acute care technology research papers of 2026\n\nSignal vs. Noise:
-  What's Real and What's Not in the Next Generation of Medical Hardware\n\n
- Building Safer Waiting Rooms: Using Tech to Solve the "Right Patient\, Rig
- ht Time" Puzzle\n\nTelemedicine in Acute Care: From the ED to the Home\n\n
- Design Thinking in the ED: Turning frontline insight into better solutions
- \n\nThe Innovation Ecosystem: Bridging the Gap Between Industry and the Fr
- ont Lines\n\nBedside to Boardroom: A Blueprint for Building a High-Impact 
- Acute Care Startup\n\nWinning the C-Suite: The Art of securing institution
- al buy-in for emerging technologies\n\nEvent URL: https://events.stanford.
- edu/event/stanford-emergency-medicine-innovation-symposium-stemi-x-4077\n
- \nSource: stanford_virtual
-LOCATION:Online
-URL:https://events.stanford.edu/event/stanford-emergency-medicine-innovati
- on-symposium-stemi-x-4077
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Stanford Emergency Medicine Innovation Symposium - S
- tEMI X
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Evaluating the Impact of Pre-Vaccination Analgesics on Influenza V
  accine Response
 DTSTART:20261121T000000Z
 DTEND:20261121T010000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:d27ac27441753625@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2363\n\nHosts Drs. Nico Cor
@@ -95,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1376: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261121T203703Z
 DTEND:20261121T213703Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:5cdebc5de93344f8@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during the annual
@@ -133,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1377: The Brightest Teen Scientists in New Jersey
 DTSTART:20261122T050000Z
 DTEND:20261122T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:461b5b184e9a6baa@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nVincent visits Brianne at 
@@ -163,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1378: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261128T050000Z
 DTEND:20261128T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:4ea9ecd7c58e7e22@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nRecorded during pediatric 
@@ -201,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1379: Gut Egoviruses and Phage Prospecting
 DTSTART:20261129T050000Z
 DTEND:20261129T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:31265f246052db86@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains an environme
@@ -239,7 +180,7 @@ SUMMARY:APACI Webinar – Current Issues and Advances in Pandemic Influenz
  a Preparedness
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:d4c523e23a82fa6e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 11:00am – 1:00pm  (Hong Kong Time)\, Onlin
@@ -260,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:Human metapneumovirus (hMPV) 25 years on
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:48a9726de81672dd@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 2PM - 3.30PM  GMT\, Online webinar\n\nEvent 
@@ -279,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Pediatric Pulmonology in the Primary Care Setting
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:49aa4c3ad75cab35@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:OverviewPediatric primary care providers play an important rol
@@ -325,7 +266,7 @@ BEGIN:VEVENT
 SUMMARY:Trigger to Target: EBV and Immune Reset in Autoimmune Disease
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:b2b9a3d87bd68151@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:Stanford Department of Medicine would like to invite all Stanf
@@ -354,7 +295,7 @@ SUMMARY:Maritime Disruptions\, Blockades\, and Cascading Humanitarian Impa
  cts | Ruth Gibson
 DTSTART;TZID=America/Los_Angeles:20261203T233000
 DTEND;TZID=America/Los_Angeles:20261204T010000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:a3cb2fe1b9f1122f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:About the event: This presentation with Dr. Ruth Gibson focuse
@@ -403,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1380: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261205T183259Z
 DTEND:20261205T193259Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:939413ddd1a4a13d@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -442,7 +383,7 @@ SUMMARY:TWiV 1381: One Small Step for a Prion\, One Giant Leap for Virus K
  ind
 DTSTART:20261206T050000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:073a470bfa3233ac@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains evidence tha
@@ -481,7 +422,7 @@ BEGIN:VEVENT
 SUMMARY:PhD Dissertation Defense: William Yu
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:7ca9c9864906f0b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:PhD Defense
 DESCRIPTION:Title:  Towards Precision Targeting of Osteoarthritis: Definin
@@ -520,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:Challenges in Humanitarian Health: Focus on Sudan
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:29e8cbbb6721341c@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - Stanford
 DESCRIPTION:The Stanford Center for Innovation in Global Health's ongoing 
@@ -558,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1382: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261212T050000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:9f4030e6cccc12a0@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -596,7 +537,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1383: Driving Down Dengue and Scaling Andes Virus
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:c4edb2ee1f7ee0f3@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects 
@@ -635,7 +576,7 @@ BEGIN:VEVENT
 SUMMARY:Register for Webinar on Treatment Guidelines
 DTSTART;TZID=America/Los_Angeles:20261214T000000
 DTEND;TZID=America/Los_Angeles:20261214T010000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:4af81a447786fd72@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2026-clinic
@@ -653,7 +594,7 @@ SUMMARY:Restarting the Clock: Valve Cultures and Antibiotic Duration After
   Endocarditis Surgery
 DTSTART:20261219T000000Z
 DTEND:20261219T010000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:edce0890e413bd0e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2968\n\nShould a positive v
@@ -678,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1384: Clinical Update With Dr. Daniel Griffin
 DTSTART:20261219T050000Z
 DTEND:20261219T060000Z
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:d8bb51e70cedc85a@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -713,11 +654,45 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:TWiV 1385: Retro Active
+DTSTART:20261220T050000Z
+DTEND:20261220T060000Z
+DTSTAMP:20261220T060749Z
+UID:e11f036c43d56e81@gid-seminars.wnprc.wisc.edu
+CATEGORIES:Podcast - TWiV
+DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the ability 
+ of retrotransposons to spread from cell to cell without an envelope glycop
+ rotein\, and how retrotransposons participate in the generation of antibod
+ y diversity. . Hosts:&nbsp\; Vincent Racaniello \, Rich Condit \, Brianne 
+ Barker \, and Angela Mingarelli Click arrow to play Download TWiV 1385 (68
+  MB .mp3\, 112 min) Subscribe (free): Apple Podcasts \, RSS \, email Becom
+ e a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! Links for this episode Support sci
+ ence education at MicrobeTV AI detects possible fraud in science papers (N
+ Y Times) Cell to cell transmission of retrotransposons (Cell) Retrotranspo
+ sons promote antibody diversity (Cell) Timestamps by&nbsp\; Jolene Ramsey.
+  Thanks! Picks of the Week Angela &#8211\; The Future of Science. What are
+  some big questions in science that AI might help answer? Brianne &#8211\;
+  Writing Resources for Scientists Blog Post Rich &#8211\; APOD: Filaments 
+ on the Rotating Sun \; Plasma Vincent &#8211\; Anthropic Releases a Trove 
+ of Hypotheses in Biology\, Generated by A.I. Intro music is by&nbsp\; Rona
+ ld Jenkees Send your virology questions and comments to twiv@microbe.tv Co
+ ntent in this podcast should not be construed as medical advice. The post 
+ TWiV 1385: Retro Active first appeared on This Week in Virology .\n\nEvent
+  URL: https://www.microbe.tv/twiv/twiv-1385/\n\nSource: twiv_podcast
+LOCATION:Podcast
+URL:https://www.microbe.tv/twiv/twiv-1385/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: TWiV 1385: Retro Active
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Current and Emerging Treatment Options for the Management of Menta
  l Health in People With HIV
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T120000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:b5709d3df72c2b1f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-grelot
@@ -735,7 +710,7 @@ BEGIN:VEVENT
 SUMMARY:CFAR Seminar with Dr. Dan Barouch
 DTSTART;TZID=America/Los_Angeles:20270115T000000
 DTEND;TZID=America/Los_Angeles:20270115T010000
-DTSTAMP:20261219T060742Z
+DTSTAMP:20261220T060749Z
 UID:7b981e6ce3b794d1@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nOnline Meeting Link: https:/
