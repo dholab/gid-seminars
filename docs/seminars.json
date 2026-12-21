@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-20T06:07:49.434506Z",
+    "generated_at": "2026-12-21T06:11:29.662608Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
@@ -45,7 +45,6 @@
       "Immunology",
       "Lecture/Presentation/Talk",
       "Modelling",
-      "Other",
       "PhD Defense",
       "Podcast - IDSA",
       "Podcast - TWiV",
@@ -59,23 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "d27ac27441753625",
-      "title": "Evaluating the Impact of Pre-Vaccination Analgesics on Influenza Vaccine Response",
-      "description": "[Podcast: Let's Talk ID] Duration: 2363\n\nHosts Drs. Nico Cortes-Penfield and Kelly Cawcutt are joined by Rhonda Colombo, MD, FIDSA, Carlie Skellington, MD, MPH, and Kat Schmidt, MPH, to discuss their research published in the Journal of Infectious Diseases , examining whether pre-vaccination analgesic use affects influenza vaccine immunogenicity and effectiveness.",
-      "url": "https://www.buzzsprout.com/2019912/episodes/20159104-evaluating-the-impact-of-pre-vaccination-analgesics-on-influenza-vaccine-response.mp3",
-      "start_datetime": "2026-11-21T00:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "Let's Talk ID",
-      "source": "idsa_podcast",
-      "category": "Podcast - IDSA",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "5cdebc5de93344f8",
       "title": "TWiV 1376: Clinical Update with Dr. Daniel Griffin",
@@ -428,6 +410,23 @@
       "organizer": null,
       "source": "uw_cfar",
       "category": "Fred Hutch Center for AIDS Research (CFAR)",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "f25d9b1ccec11d98",
+      "title": "Preventive Health Care for People With HIV: Essential Screening and Health Maintenance",
+      "description": null,
+      "url": "https://www.iasusa.org/events/webinar-2027-spach/",
+      "start_datetime": "2027-01-19T10:00:00",
+      "end_datetime": null,
+      "timezone": "America/Los_Angeles",
+      "location": "Online",
+      "organizer": null,
+      "source": "iasusa_webinars",
+      "category": "IAS-USA",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
