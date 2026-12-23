@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-22T06:08:56.968151Z",
+    "generated_at": "2026-12-23T06:08:50.125618Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 20,
+    "total_events": 21,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -280,23 +280,6 @@
       "recording_url": null
     },
     {
-      "id": "4af81a447786fd72",
-      "title": "Register for Webinar on Treatment Guidelines",
-      "description": null,
-      "url": "https://www.iasusa.org/events/webinar-2026-clinical-treatment-panel/",
-      "start_datetime": "2026-12-14T00:00:00",
-      "end_datetime": null,
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "iasusa_webinars",
-      "category": "IAS-USA",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
       "id": "edce0890e413bd0e",
       "title": "Restarting the Clock: Valve Cultures and Antibiotic Duration After Endocarditis Surgery",
       "description": "[Podcast: Let's Talk ID] Duration: 2968\n\nShould a positive valve culture restart the antibiotic clock after endocarditis surgery? ID pharmacists Dr. Nirjan Bhattarai and Dr. Dan Ilges join Let&apos;s Talk ID hosts Dr. Kelly Cawcutt and Dr. Nico Cortes-Penfield to share their recently published OFID study and why the answer is probably no.",
@@ -348,6 +331,23 @@
       "recording_url": null
     },
     {
+      "id": "46ee2ede9365035a",
+      "title": "International Day of Epidemic Preparedness 2026",
+      "description": "On this International Day of Epidemic Preparedness, WHO calls for continued commitment and action to build a world better prepared to protect everyone from future epidemics and pandemics.",
+      "url": "https://www.who.int/news-room/events/detail/2026/12/27/default-calendar/international-day-of-epidemic-preparedness-2026",
+      "start_datetime": "2026-12-27T00:00:00",
+      "end_datetime": "2026-12-28T00:00:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
       "id": "b5709d3df72c2b1f",
       "title": "Current and Emerging Treatment Options for the Management of Mental Health in People With HIV",
       "description": null,
@@ -393,6 +393,23 @@
       "organizer": null,
       "source": "iasusa_webinars",
       "category": "IAS-USA",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "27c6b972305320b4",
+      "title": "CFAS Seminar January 2027: Diagnostics with Bobbie Van Der Pol, PhD",
+      "description": "Event interval: Single day event\nAccessibility Contact: cfas@uw.edu\nEvent Types: Lectures/Seminars\n\nWe welcome your attendance at the January 2027 UW Center for AIDS & STD (CFAS): \nhttp://depts.washington.edu/cfas/ Research Seminar. \n \nPlease join us on Thursday, January 21, 2027 at 4 PM PST on Zoom. \nFor Zoom info: Please email CFAS@uw.edu or click here to be added to the mailing list: \nhttp://docs.google.com/forms/d/e/1FAIpQLSeBLOZoWLDhU5wTra_LeNAbN5iAfoW1ARO4E9Z2pFKtHRpXLA/viewform. \n\n\"Diagnostics\" \n\nBobbie Van Der Pol, PhD: \nhttps://scholars.uab.edu/582-barbara-van-der-pol\nProfessor, Medicine and Public Health\nDirector, UAB STD Diagnostics Laboratory\nUniversity of Alabama at Birmingham",
+      "url": "http://depts.washington.edu/cfas/",
+      "start_datetime": "2027-01-22T00:00:00",
+      "end_datetime": "2027-01-22T01:00:00",
+      "timezone": "America/Los_Angeles",
+      "location": "Zoom",
+      "organizer": null,
+      "source": "uw_cfar",
+      "category": "Fred Hutch Center for AIDS Research (CFAR)",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,
