@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-23T06:08:50.125618Z",
+    "generated_at": "2026-12-24T06:08:55.963376Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 21,
+    "total_events": 22,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -337,6 +337,23 @@
       "url": "https://www.who.int/news-room/events/detail/2026/12/27/default-calendar/international-day-of-epidemic-preparedness-2026",
       "start_datetime": "2026-12-27T00:00:00",
       "end_datetime": "2026-12-28T00:00:00",
+      "timezone": "UTC",
+      "location": "Online/Geneva",
+      "organizer": "World Health Organization",
+      "source": "who_events",
+      "category": "WHO",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "21e7b04b2a5e0a03",
+      "title": "WHO Health Emergencies EPI-WIN webinar: Ebola virus disease preparedness and clinical management in the WHO European Region",
+      "description": "Ebola disease remains a high-consequence infectious disease requiring vigilance even in settings where the risk of importation is low. International travel and population movement underscore the importance of timely case recognition, safe referral, laboratory diagnosis, clinical management and infection prevention and control (IPC). This WHO Health Emergencies EPI-WIN webinar, in collaboration with WHO/Europe, will provide an epidemiological update, review relevant WHO guidance and share operational experience from European hospitals.",
+      "url": "https://www.who.int/news-room/events/detail/2027/01/13/default-calendar/who-health-emergencies-epi-win-webinar-ebola-virus-disease-preparedness-and-clinical-management-in-the-who-european-region",
+      "start_datetime": "2027-01-13T12:00:00",
+      "end_datetime": "2027-01-13T13:15:00",
       "timezone": "UTC",
       "location": "Online/Geneva",
       "organizer": "World Health Organization",
