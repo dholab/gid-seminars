@@ -2,7 +2,7 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-28T06:12:33.050939Z",
+    "generated_at": "2026-12-29T06:08:56.960723Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
@@ -58,23 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "31265f246052db86",
-      "title": "TWiV 1379: Gut Egoviruses and Phage Prospecting",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains an environmental sampling workflow for the discovery of bacteriophages capable of infecting antibiotic-\u00adresistant pathogens, and the closest relatives of poxviruses found in human and animal intestines worldwide. . Hosts:&nbsp; Vincent Racaniello , Kathy Spindler , and Jolene Ramsey Click arrow to play Download TWiV 1379 (68 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 2:12 NIH Director calls for probe of &#8216;proximal origins&#8217; paper (Science) 2:34 Supreme Court denies grant cuts by Trump (Nature) 7:03 Large scale bacteriophage prospecting (eLife) 12:20 Closest relatives of poxviruses in animal guts (Nature) 47:44 Tom Delmont on TWiV 1281 48:29 Letters read on TWiV 1379 1:24:17 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:38:23 Kathy &#8211; Stumblework Studios &nbsp; &nbsp; Sewing machine Jolene &#8211; Trustworthy communication from scientists (UK) survey and practices Vincent &#8211; QED The Strange Theory of Light and Matter by Richard Feynman Listener Pick Susana &#8211; Paul Has Measles Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1379: Gut Egoviruses and Phage Prospecting first appeared on This Week in Virology .",
-      "url": "https://www.microbe.tv/twiv/twiv-1379/",
-      "start_datetime": "2026-11-29T05:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Podcast",
-      "organizer": "This Week in Virology",
-      "source": "twiv_podcast",
-      "category": "Podcast - TWiV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "d4c523e23a82fa6e",
       "title": "APACI Webinar \u2013 Current Issues and Advances in Pandemic Influenza Preparedness",
@@ -444,6 +427,23 @@
       "organizer": null,
       "source": "iasusa_webinars",
       "category": "IAS-USA",
+      "tags": [],
+      "access_restriction": "Public",
+      "registration_url": null,
+      "recording_url": null
+    },
+    {
+      "id": "edad2e20f7b1370e",
+      "title": "Early Career Researcher (ECR) Grant Writing Webinar",
+      "description": "Grant writing is an essential part of an academic career \u2013 but how do you get started? What should you (and shouldn\u2019t you) include? In this Early Career Researcher (ECR) focused session, we\u2019ll discuss strategies for coming up with grant ideas, turning those ideas into plans, and how to piece it all into a successful research proposal. Ryan Thwaites is an Associate Professor in Respiratory Immunology at Imperial College London and will share his personal experience of navigating grant and fellows",
+      "url": "https://www.isrv.global/events-calendar/early-career-researcher-ecr-grant-writing-webinar/",
+      "start_datetime": "2027-01-27T12:00:00",
+      "end_datetime": null,
+      "timezone": "UTC",
+      "location": "Online",
+      "organizer": "ISRV",
+      "source": "isrv_events",
+      "category": "ISRV",
       "tags": [],
       "access_restriction": "Public",
       "registration_url": null,

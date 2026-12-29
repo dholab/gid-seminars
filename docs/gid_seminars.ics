@@ -7,48 +7,11 @@ X-WR-CALDESC:Aggregated seminars and webinars for Global Infectious Diseas
  e research
 X-WR-CALNAME:GID Seminars
 BEGIN:VEVENT
-SUMMARY:TWiV 1379: Gut Egoviruses and Phage Prospecting
-DTSTART:20261129T050000Z
-DTEND:20261129T060000Z
-DTSTAMP:20261228T061233Z
-UID:31265f246052db86@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Podcast - TWiV
-DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains an environme
- ntal sampling workflow for the discovery of bacteriophages capable of infe
- cting antibiotic-­resistant pathogens\, and the closest relatives of poxv
- iruses found in human and animal intestines worldwide. . Hosts:&nbsp\; Vin
- cent Racaniello \, Kathy Spindler \, and Jolene Ramsey Click arrow to play
-  Download TWiV 1379 (68 MB .mp3\, 112 min) Subscribe (free):&nbsp\; Apple 
- Podcasts \,&nbsp\; RSS \,&nbsp\; email Become a&nbsp\; patron &nbsp\;of&nb
- sp\;TWiV! Links for this episode Support science education at MicrobeTV 2:
- 12 NIH Director calls for probe of &#8216\;proximal origins&#8217\; paper 
- (Science) 2:34 Supreme Court denies grant cuts by Trump (Nature) 7:03 Larg
- e scale bacteriophage prospecting (eLife) 12:20 Closest relatives of poxvi
- ruses in animal guts (Nature) 47:44 Tom Delmont on TWiV 1281 48:29 Letters
-  read on TWiV 1379 1:24:17 Timestamps by&nbsp\; Jolene Ramsey. Thanks! Pic
- ks of the Week 1:38:23 Kathy &#8211\; Stumblework Studios &nbsp\; &nbsp\; 
- Sewing machine Jolene &#8211\; Trustworthy communication from scientists (
- UK) survey and practices Vincent &#8211\; QED The Strange Theory of Light 
- and Matter by Richard Feynman Listener Pick Susana &#8211\; Paul Has Measl
- es Intro music is by&nbsp\; Ronald Jenkees Send your virology questions an
- d comments to twiv@microbe.tv Content in this podcast should not be constr
- ued as medical advice. The post TWiV 1379: Gut Egoviruses and Phage Prospe
- cting first appeared on This Week in Virology .\n\nEvent URL: https://www.
- microbe.tv/twiv/twiv-1379/\n\nSource: twiv_podcast
-LOCATION:Podcast
-URL:https://www.microbe.tv/twiv/twiv-1379/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: TWiV 1379: Gut Egoviruses and Phage Prospecting
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:APACI Webinar – Current Issues and Advances in Pandemic Influenz
  a Preparedness
 DTSTART:20261201T110000Z
 DTEND:20261201T120000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:d4c523e23a82fa6e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 11:00am – 1:00pm  (Hong Kong Time)\, Onlin
@@ -69,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:Human metapneumovirus (hMPV) 25 years on
 DTSTART:20261201T140000Z
 DTEND:20261201T150000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:48a9726de81672dd@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:1 December 2026 - 2PM - 3.30PM  GMT\, Online webinar\n\nEvent 
@@ -88,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:Pediatric Pulmonology in the Primary Care Setting
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:49aa4c3ad75cab35@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:OverviewPediatric primary care providers play an important rol
@@ -134,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Trigger to Target: EBV and Immune Reset in Autoimmune Disease
 DTSTART;TZID=America/Los_Angeles:20261202T200000
 DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:b2b9a3d87bd68151@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Lecture/Presentation/Talk
 DESCRIPTION:Stanford Department of Medicine would like to invite all Stanf
@@ -163,7 +126,7 @@ SUMMARY:Maritime Disruptions\, Blockades\, and Cascading Humanitarian Impa
  cts | Ruth Gibson
 DTSTART;TZID=America/Los_Angeles:20261203T233000
 DTEND;TZID=America/Los_Angeles:20261204T010000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:a3cb2fe1b9f1122f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:About the event: This presentation with Dr. Ruth Gibson focuse
@@ -212,7 +175,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1380: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261205T183259Z
 DTEND:20261205T193259Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:939413ddd1a4a13d@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -251,7 +214,7 @@ SUMMARY:TWiV 1381: One Small Step for a Prion\, One Giant Leap for Virus K
  ind
 DTSTART:20261206T050000Z
 DTEND:20261206T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:073a470bfa3233ac@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains evidence tha
@@ -290,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:PhD Dissertation Defense: William Yu
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:7ca9c9864906f0b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:PhD Defense
 DESCRIPTION:Title:  Towards Precision Targeting of Osteoarthritis: Definin
@@ -329,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Challenges in Humanitarian Health: Focus on Sudan
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:29e8cbbb6721341c@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - Stanford
 DESCRIPTION:The Stanford Center for Innovation in Global Health's ongoing 
@@ -367,7 +330,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1382: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261212T050000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:9f4030e6cccc12a0@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -405,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1383: Driving Down Dengue and Scaling Andes Virus
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:c4edb2ee1f7ee0f3@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects 
@@ -445,7 +408,7 @@ SUMMARY:Restarting the Clock: Valve Cultures and Antibiotic Duration After
   Endocarditis Surgery
 DTSTART:20261219T000000Z
 DTEND:20261219T010000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:edce0890e413bd0e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2968\n\nShould a positive v
@@ -470,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1384: Clinical Update With Dr. Daniel Griffin
 DTSTART:20261219T050000Z
 DTEND:20261219T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:d8bb51e70cedc85a@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -508,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1385: Retro Active
 DTSTART:20261220T050000Z
 DTEND:20261220T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:e11f036c43d56e81@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the ability 
@@ -542,7 +505,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1386: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261226T050000Z
 DTEND:20261226T060000Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:87b978dd88565399@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -580,7 +543,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1387: Flu School is in Session
 DTSTART:20261227T180501Z
 DTEND:20261227T190501Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:a5babf6518c33342@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nVincent travels to the IRS
@@ -611,7 +574,7 @@ SUMMARY:WHO Health Emergencies EPI-WIN webinar: Ebola virus disease prepar
  edness and clinical management in the WHO European Region
 DTSTART:20270113T120000Z
 DTEND:20270113T131500Z
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:21e7b04b2a5e0a03@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:Ebola disease remains a high-consequence infectious disease re
@@ -641,7 +604,7 @@ SUMMARY:Current and Emerging Treatment Options for the Management of Menta
  l Health in People With HIV
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T120000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:b5709d3df72c2b1f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-grelot
@@ -659,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:CFAR Seminar with Dr. Dan Barouch
 DTSTART;TZID=America/Los_Angeles:20270115T000000
 DTEND;TZID=America/Los_Angeles:20270115T010000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:7b981e6ce3b794d1@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nOnline Meeting Link: https:/
@@ -698,7 +661,7 @@ SUMMARY:Preventive Health Care for People With HIV: Essential Screening an
  d Health Maintenance
 DTSTART;TZID=America/Los_Angeles:20270119T100000
 DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:f25d9b1ccec11d98@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-spach/
@@ -717,7 +680,7 @@ SUMMARY:CFAS Seminar January 2027: Diagnostics with Bobbie Van Der Pol\, P
  hD
 DTSTART;TZID=America/Los_Angeles:20270122T000000
 DTEND;TZID=America/Los_Angeles:20270122T010000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:27c6b972305320b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nAccessibility Contact: cfas@
@@ -745,7 +708,7 @@ SUMMARY:Part 2: Drug Resistance Considerations and Pharmacologic Challenge
  s for Long-Acting Antiretroviral Therapies
 DTSTART;TZID=America/Los_Angeles:20270126T100000
 DTEND;TZID=America/Los_Angeles:20270126T110000
-DTSTAMP:20261228T061233Z
+DTSTAMP:20261229T060856Z
 UID:16ac32e461debdc5@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-muta-2
@@ -756,6 +719,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Part 2: Drug Resistance Considerations and Pharmacol
  ogic Challenges for Long-Acting Antiretroviral Therapies
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Early Career Researcher (ECR) Grant Writing Webinar
+DTSTART:20270127T120000Z
+DTEND:20270127T130000Z
+DTSTAMP:20261229T060856Z
+UID:edad2e20f7b1370e@gid-seminars.wnprc.wisc.edu
+CATEGORIES:ISRV
+DESCRIPTION:Grant writing is an essential part of an academic career – b
+ ut how do you get started? What should you (and shouldn’t you) include? 
+ In this Early Career Researcher (ECR) focused session\, we’ll discuss st
+ rategies for coming up with grant ideas\, turning those ideas into plans\,
+  and how to piece it all into a successful research proposal. Ryan Thwaite
+ s is an Associate Professor in Respiratory Immunology at Imperial College 
+ London and will share his personal experience of navigating grant and fell
+ ows\n\nEvent URL: https://www.isrv.global/events-calendar/early-career-res
+ earcher-ecr-grant-writing-webinar/\n\nSource: isrv_events
+LOCATION:Online
+URL:https://www.isrv.global/events-calendar/early-career-researcher-ecr-gr
+ ant-writing-webinar/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Early Career Researcher (ECR) Grant Writing Webinar
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
