@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2026-12-31T06:08:40.693495Z",
+    "generated_at": "2027-01-01T06:09:15.652898Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 23,
+    "total_events": 21,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -58,40 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "d4c523e23a82fa6e",
-      "title": "APACI Webinar \u2013 Current Issues and Advances in Pandemic Influenza Preparedness",
-      "description": "1 December 2026 - 11:00am \u2013 1:00pm  (Hong Kong Time), Online Webinar",
-      "url": "https://www.isrv.global/events-calendar/apaci-webinar-current-issues-and-advances-in-pandemic-influenza-preparedness/",
-      "start_datetime": "2026-12-01T11:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Online",
-      "organizer": "ISRV",
-      "source": "isrv_events",
-      "category": "ISRV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "48a9726de81672dd",
-      "title": "Human metapneumovirus (hMPV) 25 years on",
-      "description": "1 December 2026 - 2PM - 3.30PM  GMT, Online webinar",
-      "url": "https://www.isrv.global/events-calendar/human-metapneumovirus-hmpv-25-years-on/",
-      "start_datetime": "2026-12-01T14:00:00",
-      "end_datetime": null,
-      "timezone": "UTC",
-      "location": "Online",
-      "organizer": "ISRV",
-      "source": "isrv_events",
-      "category": "ISRV",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "49aa4c3ad75cab35",
       "title": "Pediatric Pulmonology in the Primary Care Setting",
