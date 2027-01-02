@@ -7,85 +7,11 @@ X-WR-CALDESC:Aggregated seminars and webinars for Global Infectious Diseas
  e research
 X-WR-CALNAME:GID Seminars
 BEGIN:VEVENT
-SUMMARY:Pediatric Pulmonology in the Primary Care Setting
-DTSTART;TZID=America/Los_Angeles:20261202T200000
-DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20270101T060915Z
-UID:49aa4c3ad75cab35@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Class/Seminar
-DESCRIPTION:OverviewPediatric primary care providers play an important rol
- e in diagnosing and managing children and young adults with pulmonary cond
- itions. In this webinar\, primary care providers will learn more about dif
- ficult to diagnose and treat pulmonary conditions that they may see in the
- ir practice. These could include severe or atypical asthma\, recurrent or 
- persistent pneumonia\, sleep disorders (account for about 40% of all pulmo
- nary referrals)\, abnormal chest radiographs\, and chronic cough. Provider
- s will leave this webinar with the ability to diagnose and provide daily m
- anagement of these conditions and learn also when to consider consulting w
- ith a pediatric pulmonary specialist for advice.\n\nRegistrationRegistrati
- on for all practitioners - free\n\nTo register for this activity\, please 
- click HERE.\n\nCreditsAMA PRA Category 1 Credits™ (1.00 hours)\, AAPA Ca
- tegory 1 CME credits (1.00 hours)\, ANCC Contact Hours (1.00 hours)\, Non-
- Physician Participation Credit (1.00 hours)\n\nTarget AudienceSpecialties 
- - PediatricsProfessions - Advance Practice Nurse (APN)\, Non-Physician\, N
- urse\, Physician\, Physician Associate ObjectivesAt the conclusion of this
-  activity\, learners should be able to:\n1. Identify common patient and ca
- regiver education needs related to the management of pediatric asthma\n2. 
- Discuss how to proceed when a patient has an unclear asthma diagnosis or d
- ifficult-to-treat asthma\n3. Identify how to treat patients with recurrent
-  pneumonia\n4. Define how to approach treating chronic cough in pediatric 
- patients of different ages\n\nAccreditationIn support of improving patient
-  care\, Stanford Medicine is jointly accredited by the Accreditation Counc
- il for Continuing Medical Education (ACCME)\, the Accreditation Council fo
- r Pharmacy Education (ACPE)\, and the American Nurses Credentialing Center
-  (ANCC)\, to provide continuing education for the healthcare team. \n\nCre
- dit Designation \nAmerican Medical Association (AMA) \nStanford Medicine d
- esignates this Live Activity for a maximum of 1.00 A\n\nEvent URL: https:/
- /events.stanford.edu/event/pediatric-pulmonology-in-the-primary-care-setti
- ng\n\nSource: stanford_virtual
-LOCATION:Online
-URL:https://events.stanford.edu/event/pediatric-pulmonology-in-the-primary
- -care-setting
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Pediatric Pulmonology in the Primary Care Setting
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Trigger to Target: EBV and Immune Reset in Autoimmune Disease
-DTSTART;TZID=America/Los_Angeles:20261202T200000
-DTEND;TZID=America/Los_Angeles:20261202T210000
-DTSTAMP:20270101T060915Z
-UID:b2b9a3d87bd68151@gid-seminars.wnprc.wisc.edu
-CATEGORIES:Lecture/Presentation/Talk
-DESCRIPTION:Stanford Department of Medicine would like to invite all Stanf
- ord community members to attend this instance of the Medicine Grand Rounds
-  (MGR) series\, which will feature Bill Robinson\, MD\, PhD\, Stanford’s
-  chief of immunology and rheumatology and a biotech entrepreneur whose res
- earch uncovers the triggers of autoimmune diseases like rheumatoid arthrit
- is\, lupus\, and multiple sclerosis\, and turns those findings into next-g
- eneration diagnostics and therapies.\n\nCE accreditation info here.\n\nCME
-  Activity ID: 58652\n\nMOC Credit (1): Complete this form after each sessi
- on\; reflective statement (1-2 sentences) required.\n\nEvent URL: https://
- events.stanford.edu/event/medicine-grand-rounds-with-bill-robinson-md-phd
- \n\nSource: stanford_virtual
-LOCATION:Li Ka Shing Center\, Berg Hall
-URL:https://events.stanford.edu/event/medicine-grand-rounds-with-bill-robi
- nson-md-phd
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Trigger to Target: EBV and Immune Reset in Autoimmun
- e Disease
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Maritime Disruptions\, Blockades\, and Cascading Humanitarian Impa
  cts | Ruth Gibson
 DTSTART;TZID=America/Los_Angeles:20261203T233000
 DTEND;TZID=America/Los_Angeles:20261204T010000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:a3cb2fe1b9f1122f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Class/Seminar
 DESCRIPTION:About the event: This presentation with Dr. Ruth Gibson focuse
@@ -134,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1380: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261205T183259Z
 DTEND:20261205T193259Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:939413ddd1a4a13d@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -173,7 +99,7 @@ SUMMARY:TWiV 1381: One Small Step for a Prion\, One Giant Leap for Virus K
  ind
 DTSTART:20261206T050000Z
 DTEND:20261206T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:073a470bfa3233ac@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains evidence tha
@@ -212,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:PhD Dissertation Defense: William Yu
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:7ca9c9864906f0b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:PhD Defense
 DESCRIPTION:Title:  Towards Precision Targeting of Osteoarthritis: Definin
@@ -251,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:Challenges in Humanitarian Health: Focus on Sudan
 DTSTART;TZID=America/Los_Angeles:20261209T200000
 DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:29e8cbbb6721341c@gid-seminars.wnprc.wisc.edu
 CATEGORIES:University - Stanford
 DESCRIPTION:The Stanford Center for Innovation in Global Health's ongoing 
@@ -289,7 +215,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1382: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261212T050000Z
 DTEND:20261212T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:9f4030e6cccc12a0@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -327,7 +253,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1383: Driving Down Dengue and Scaling Andes Virus
 DTSTART:20261213T050000Z
 DTEND:20261213T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:c4edb2ee1f7ee0f3@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects 
@@ -342,17 +268,17 @@ DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the effects
  andemic is wrong (Science) 7:11 Dengue control with Wolbachia in Indonesia
   (Nat Med) 18:23 Genomic surveillance of Andes virus (Nat Comm) 55:00 Lett
  ers read on TWiV 1383 1:15:39 Timestamps by&nbsp\; Jolene Ramsey. Thanks! 
- Picks of the Week 1:35:34 Kathy &#8211\; Nancy Grace Roman Nancy Grace Rom
- an telescope &nbsp\;&nbsp\; First images Nancy Grace Roman papers AIP digi
- tization of a collection relating to prominent women in physics Rich &#821
- 1\; Some Scientists Have ‘Magic Hands’ in the Lab. This A.I. Is Learni
- ng Why. by Carl Zimmer \; Transfyr Alan &#8211\; The Linux Command Line fr
- ee eBook Vincent &#8211\; The End of Everything by Katie Mack Intro music 
- is by&nbsp\; Ronald Jenkees Send your virology questions and comments to t
- wiv@microbe.tv Content in this podcast should not be construed as medical 
- advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus fi
- rst appeared on This Wee\n\nEvent URL: https://www.microbe.tv/twiv/twiv-13
- 83/\n\nSource: twiv_podcast
+ Picks of the Week 1:35:34 Kathy &#8211\; Nancy Grace Roman \; Nancy Grace 
+ Roman telescope \; First images \; Nancy Grace Roman papers \; AIP digitiz
+ ation of a collection relating to prominent women in physics Rich &#8211\;
+  Some Scientists Have ‘Magic Hands’ in the Lab. This A.I. Is Learning 
+ Why. by Carl Zimmer \; Transfyr Alan &#8211\; The Linux Command Line free 
+ eBook Vincent &#8211\; The End of Everything by Katie Mack Intro music is 
+ by&nbsp\; Ronald Jenkees Send your virology questions and comments to twiv
+ @microbe.tv Content in this podcast should not be construed as medical adv
+ ice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first
+  appeared on This Week in \n\nEvent URL: https://www.microbe.tv/twiv/twiv-
+ 1383/\n\nSource: twiv_podcast
 LOCATION:Podcast
 URL:https://www.microbe.tv/twiv/twiv-1383/
 BEGIN:VALARM
@@ -367,7 +293,7 @@ SUMMARY:Restarting the Clock: Valve Cultures and Antibiotic Duration After
   Endocarditis Surgery
 DTSTART:20261219T000000Z
 DTEND:20261219T010000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:edce0890e413bd0e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - IDSA
 DESCRIPTION:[Podcast: Let's Talk ID] Duration: 2968\n\nShould a positive v
@@ -392,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1384: Clinical Update With Dr. Daniel Griffin
 DTSTART:20261219T050000Z
 DTEND:20261219T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:d8bb51e70cedc85a@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -409,15 +335,15 @@ DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
  eltamivir for critically ill patients with influenza\, association of card
  iovascular outcomes with vaccination status\, long-term symptoms\, after h
  ospitalization for COVID-19\, and symptom burden and duration of COVID-19 
- and influenza. Click arrow to play Download TWiV 1384 (36 MB .mp3\, 60 min
- ) Subscribe (free): Apple Podcasts \, RSS \, email Become a&nbsp\; patron 
- &nbsp\;of&nbsp\;TWiV! Links for this episode How Bird Flu on a Utah Mink F
- arm Could Turn Into a Deadly ‘ Experiment’ (NY Times) Preliminary repo
- rt on H5N1 highly pathogenic avian influenza in Utah mink \, August 2026 (
- virological.org) US lawmakers block controversial White House science over
- haul (Nature) Senator Banks Introduces Bill to Reform&nbsp\;Vaccine Compen
- sation (Banks.senate.gov) Id\n\nEvent URL: https://www.microbe.tv/twiv/twi
- v-1384/\n\nSource: twiv_podcast
+ and influenza. Click arrow to play Download&nbsp\; TWiV 1384 (36 MB .mp3\,
+  60 min) Subscribe (free):&nbsp\; Apple Podcasts \, RSS \,&nbsp\; email Be
+ come a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! Links for this episode How Bird
+  Flu on a Utah Mink Farm Could Turn Into a Deadly ‘ Experiment’ (NY Ti
+ mes) 2:03 Preliminary report on H5N1 highly pathogenic avian influenza in 
+ Utah mink \, August 2026 (virological.org) 2:49 US lawmakers block controv
+ ersial White House science overhaul (Nature) 7:14 Senator Banks Introduces
+  Bill to Reform Vaccine Compen\n\nEvent URL: https://www.microbe.tv/twiv/t
+ wiv-1384/\n\nSource: twiv_podcast
 LOCATION:Podcast
 URL:https://www.microbe.tv/twiv/twiv-1384/
 BEGIN:VALARM
@@ -430,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1385: Retro Active
 DTSTART:20261220T050000Z
 DTEND:20261220T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:e11f036c43d56e81@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the ability 
@@ -438,20 +364,21 @@ DESCRIPTION:[Podcast: This Week in Virology]\n\nTWiV explains the ability
  rotein\, and how retrotransposons participate in the generation of antibod
  y diversity. . Hosts:&nbsp\; Vincent Racaniello \, Rich Condit \, Brianne 
  Barker \, and Angela Mingarelli Click arrow to play Download TWiV 1385 (68
-  MB .mp3\, 112 min) Subscribe (free): Apple Podcasts \, RSS \, email Becom
- e a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! Links for this episode Support sci
- ence education at MicrobeTV AI detects possible fraud in science papers (N
- Y Times) Cell to cell transmission of retrotransposons (Cell) Retrotranspo
- sons promote antibody diversity (Cell) Timestamps by&nbsp\; Jolene Ramsey.
-  Thanks! Picks of the Week Angela &#8211\; The Future of Science. What are
-  some big questions in science that AI might help answer? Brianne &#8211\;
-  Writing Resources for Scientists Blog Post Rich &#8211\; APOD: Filaments 
- on the Rotating Sun \; Plasma Vincent &#8211\; Anthropic Releases a Trove 
- of Hypotheses in Biology\, Generated by A.I. Intro music is by&nbsp\; Rona
- ld Jenkees Send your virology questions and comments to twiv@microbe.tv Co
- ntent in this podcast should not be construed as medical advice. The post 
- TWiV 1385: Retro Active first appeared on This Week in Virology .\n\nEvent
-  URL: https://www.microbe.tv/twiv/twiv-1385/\n\nSource: twiv_podcast
+  MB .mp3\, 112 min) Subscribe (free):&nbsp\; Apple Podcasts \,&nbsp\; RSS 
+ \,&nbsp\; email Become a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! Links for thi
+ s episode Support science education at MicrobeTV 7:25 AI detects possible 
+ fraud in science papers (NY Times) 8:48 Cell to cell transmission of retro
+ transposons (Cell) 19:03 Retrotransposons promote antibody diversity (Cell
+ ) 1:00:08 Timestamps by&nbsp\; Jolene Ramsey. Thanks! Picks of the Week 1:
+ 30:26 Angela &#8211\; The Future of Science. What are some big questions i
+ n science that AI might help answer? Brianne &#8211\; Writing Resources fo
+ r Scientists Blog Post Rich &#8211\; APOD: Filaments on the Rotating Sun 
+ \; Plasma Vincent &#8211\; Anthropic Releases a Trove of Hypotheses in Bio
+ logy\, Generated by A.I. Intro music is by&nbsp\; Ronald Jenkees Send your
+  virology questions and comments to twiv@microbe.tv Content in this podcas
+ t should not be construed as medical advice. The post TWiV 1385: Retro Act
+ ive first appeared on This Week in Virology .\n\nEvent URL: https://www.mi
+ crobe.tv/twiv/twiv-1385/\n\nSource: twiv_podcast
 LOCATION:Podcast
 URL:https://www.microbe.tv/twiv/twiv-1385/
 BEGIN:VALARM
@@ -464,7 +391,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1386: Clinical Update with Dr. Daniel Griffin
 DTSTART:20261226T050000Z
 DTEND:20261226T060000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:87b978dd88565399@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
@@ -472,24 +399,24 @@ DESCRIPTION:[Podcast: This Week in Virology]\n\nIn his weekly clinical upd
  ee cases of MERS and 1 death in China\, mpox circulation and identificatio
  n of a rabid rabbit in Vermont\, before Dr. Griffin deep dives into recent
   statistics Ebola\, RSV\, influenza\, SARS-CoV-2 infections and measles\, 
- new measles associated deaths Indiana\, the CDC’s plan to eliminate meas
- les from the US\, failures that lead to the measles epidemic in Bangladesh
-  return to the idea of global eradication of measles\, the pediatric burde
- n of RSV\, vaccination as a modified of long COVID and the first NIH suppo
- rted trial for long COVID in the young adult population. Click arrow to pl
- ay Download TWiV 1386 (25 MB .mp3\, 41 min) Subscribe (free): Apple Podcas
- ts \, RSS \, email Become a&nbsp\; patron &nbsp\;of&nbsp\;TWiV! Links for 
- this episode Middle East respiratory syndrome (MERS) – China WHO) China 
- confirms first MERS cases since 2015\, with one death (Reuters) China on A
- lert After the Return of a Coronavirus Last Seen in 2015 (NY Times) U.S. C
- ase Data: Monkeypox (CDC: Monkeypox) Rabies in a Domestic Rabbit in Vermon
- t\, August 2024 (NEJM: Evidence) Monty Python and the Holy Grail (Wikipedi
- a) Rabbit of Caerbannog (Wikipedia) Monty Python The Holy Grail &#8211\; T
- he killer bunny (YouTube) INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL 
- MEASLES DEATHS (Indiana: Department of Health) CDC Releases Plan to Regain
-  U.S. Measles Elimination Status (CDC: Newsroom) C.D.C. Announces Strategy
-  for U.S. to Regai\n\nEvent URL: https://www.microbe.tv/twiv/twiv-1386/\n
- \nSource: twiv_podcast
+ new measles associated deaths in Indiana\, the CDC’s plan to eliminate m
+ easles from the US\, failures that lead to the measles epidemic in Banglad
+ esh return to the idea of global eradication of measles\, the pediatric bu
+ rden of RSV\, vaccination as a modified treatment of long COVID and the fi
+ rst NIH supported trial for long COVID in the young adult population. Clic
+ k arrow to play Download&nbsp\; TWiV 1386 (25 MB .mp3\, 41 min) Subscribe 
+ (free):&nbsp\; Apple Podcasts \, RSS \,&nbsp\; email Become a&nbsp\; patro
+ n &nbsp\;of&nbsp\;TWiV! Links for this episode Middle East respiratory syn
+ drome (MERS) – China WHO) 1:56 China confirms first MERS cases since 201
+ 5\, with one death (Reuters) 1:56 China on Alert After the Return of a Cor
+ onavirus Last Seen in 2015 (NY Times) 1:56 U.S. Case Data: Monkeypox (CDC:
+  Monkeypox) 5:06 Rabies in a Domestic Rabbit in Vermont\, August 2024 (NEJ
+ M: Evidence) 6:21 Monty Python and the Holy Grail (Wikipedia) 8:04 Rabbit 
+ of Caerbannog (Wikipedia) 8:11 Monty Python The Holy Grail &#8211\; The ki
+ ller bunny (YouTube) 7:47 INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL 
+ MEASLES DEATHS (Indiana: Department of Health) 9:23 CDC Releases Plan to R
+ egain U.S. Measles El\n\nEvent URL: https://www.microbe.tv/twiv/twiv-1386/
+ \n\nSource: twiv_podcast
 LOCATION:Podcast
 URL:https://www.microbe.tv/twiv/twiv-1386/
 BEGIN:VALARM
@@ -502,7 +429,7 @@ BEGIN:VEVENT
 SUMMARY:TWiV 1387: Flu School is in Session
 DTSTART:20261227T180501Z
 DTEND:20261227T190501Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:a5babf6518c33342@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Podcast - TWiV
 DESCRIPTION:[Podcast: This Week in Virology]\n\nVincent travels to the IRS
@@ -533,7 +460,7 @@ SUMMARY:WHO Health Emergencies EPI-WIN webinar: Ebola virus disease prepar
  edness and clinical management in the WHO European Region
 DTSTART:20270113T120000Z
 DTEND:20270113T131500Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:21e7b04b2a5e0a03@gid-seminars.wnprc.wisc.edu
 CATEGORIES:WHO
 DESCRIPTION:Ebola disease remains a high-consequence infectious disease re
@@ -563,7 +490,7 @@ SUMMARY:Current and Emerging Treatment Options for the Management of Menta
  l Health in People With HIV
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T120000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:b5709d3df72c2b1f@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-grelot
@@ -581,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:CFAR Seminar with Dr. Dan Barouch
 DTSTART;TZID=America/Los_Angeles:20270115T000000
 DTEND;TZID=America/Los_Angeles:20270115T010000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:7b981e6ce3b794d1@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nOnline Meeting Link: https:/
@@ -620,7 +547,7 @@ SUMMARY:Preventive Health Care for People With HIV: Essential Screening an
  d Health Maintenance
 DTSTART;TZID=America/Los_Angeles:20270119T100000
 DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:f25d9b1ccec11d98@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-spach/
@@ -639,7 +566,7 @@ SUMMARY:CFAS Seminar January 2027: Diagnostics with Bobbie Van Der Pol\, P
  hD
 DTSTART;TZID=America/Los_Angeles:20270122T000000
 DTEND;TZID=America/Los_Angeles:20270122T010000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:27c6b972305320b4@gid-seminars.wnprc.wisc.edu
 CATEGORIES:Fred Hutch Center for AIDS Research (CFAR)
 DESCRIPTION:Event interval: Single day event\nAccessibility Contact: cfas@
@@ -667,7 +594,7 @@ SUMMARY:Part 2: Drug Resistance Considerations and Pharmacologic Challenge
  s for Long-Acting Antiretroviral Therapies
 DTSTART;TZID=America/Los_Angeles:20270126T100000
 DTEND;TZID=America/Los_Angeles:20270126T110000
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:16ac32e461debdc5@gid-seminars.wnprc.wisc.edu
 CATEGORIES:IAS-USA
 DESCRIPTION:\nEvent URL: https://www.iasusa.org/events/webinar-2027-muta-2
@@ -685,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:Early Career Researcher (ECR) Grant Writing Webinar
 DTSTART:20270127T120000Z
 DTEND:20270127T130000Z
-DTSTAMP:20270101T060915Z
+DTSTAMP:20270102T060757Z
 UID:edad2e20f7b1370e@gid-seminars.wnprc.wisc.edu
 CATEGORIES:ISRV
 DESCRIPTION:Grant writing is an essential part of an academic career – b

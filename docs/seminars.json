@@ -2,12 +2,12 @@
   "metadata": {
     "title": "GID Seminars Feed",
     "description": "Aggregated seminars and webinars for Global Infectious Disease research",
-    "generated_at": "2027-01-01T06:09:15.652898Z",
+    "generated_at": "2027-01-02T06:07:57.807286Z",
     "time_window": {
       "days_behind": 30,
       "days_ahead": 30
     },
-    "total_events": 21,
+    "total_events": 19,
     "sources": [
       "astmh_events",
       "avac_events",
@@ -58,40 +58,6 @@
     ]
   },
   "events": [
-    {
-      "id": "49aa4c3ad75cab35",
-      "title": "Pediatric Pulmonology in the Primary Care Setting",
-      "description": "OverviewPediatric primary care providers play an important role in diagnosing and managing children and young adults with pulmonary conditions. In this webinar, primary care providers will learn more about difficult to diagnose and treat pulmonary conditions that they may see in their practice. These could include severe or atypical asthma, recurrent or persistent pneumonia, sleep disorders (account for about 40% of all pulmonary referrals), abnormal chest radiographs, and chronic cough. Providers will leave this webinar with the ability to diagnose and provide daily management of these conditions and learn also when to consider consulting with a pediatric pulmonary specialist for advice.\n\nRegistrationRegistration for all practitioners - free\n\nTo register for this activity, please click HERE.\n\nCreditsAMA PRA Category 1 Credits\u2122 (1.00 hours), AAPA Category 1 CME credits (1.00 hours), ANCC Contact Hours (1.00 hours), Non-Physician Participation Credit (1.00 hours)\n\nTarget AudienceSpecialties - PediatricsProfessions - Advance Practice Nurse (APN), Non-Physician, Nurse, Physician, Physician Associate ObjectivesAt the conclusion of this activity, learners should be able to:\n1. Identify common patient and caregiver education needs related to the management of pediatric asthma\n2. Discuss how to proceed when a patient has an unclear asthma diagnosis or difficult-to-treat asthma\n3. Identify how to treat patients with recurrent pneumonia\n4. Define how to approach treating chronic cough in pediatric patients of different ages\n\nAccreditationIn support of improving patient care, Stanford Medicine is jointly accredited by the Accreditation Council for Continuing Medical Education (ACCME), the Accreditation Council for Pharmacy Education (ACPE), and the American Nurses Credentialing Center (ANCC), to provide continuing education for the healthcare team. \n\nCredit Designation \nAmerican Medical Association (AMA) \nStanford Medicine designates this Live Activity for a maximum of 1.00 A",
-      "url": "https://events.stanford.edu/event/pediatric-pulmonology-in-the-primary-care-setting",
-      "start_datetime": "2026-12-02T20:00:00",
-      "end_datetime": "2026-12-02T21:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Online",
-      "organizer": null,
-      "source": "stanford_virtual",
-      "category": "Class/Seminar",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
-    {
-      "id": "b2b9a3d87bd68151",
-      "title": "Trigger to Target: EBV and Immune Reset in Autoimmune Disease",
-      "description": "Stanford Department of Medicine would like to invite all Stanford community members to attend this instance of the Medicine Grand Rounds (MGR) series, which will feature Bill Robinson, MD, PhD, Stanford\u2019s chief of immunology and rheumatology and a biotech entrepreneur whose research uncovers the triggers of autoimmune diseases like rheumatoid arthritis, lupus, and multiple sclerosis, and turns those findings into next-generation diagnostics and therapies.\n\nCE accreditation info here.\n\nCME Activity ID: 58652\n\nMOC Credit (1): Complete this form after each session; reflective statement (1-2 sentences) required.",
-      "url": "https://events.stanford.edu/event/medicine-grand-rounds-with-bill-robinson-md-phd",
-      "start_datetime": "2026-12-02T20:00:00",
-      "end_datetime": "2026-12-02T21:00:00",
-      "timezone": "America/Los_Angeles",
-      "location": "Li Ka Shing Center, Berg Hall",
-      "organizer": null,
-      "source": "stanford_virtual",
-      "category": "Lecture/Presentation/Talk",
-      "tags": [],
-      "access_restriction": "Public",
-      "registration_url": null,
-      "recording_url": null
-    },
     {
       "id": "a3cb2fe1b9f1122f",
       "title": "Maritime Disruptions, Blockades, and Cascading Humanitarian Impacts | Ruth Gibson",
@@ -197,7 +163,7 @@
     {
       "id": "c4edb2ee1f7ee0f3",
       "title": "TWiV 1383: Driving Down Dengue and Scaling Andes Virus",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the effects of city-wide deployment of Wolbachia-containing mosquitoes on dengue incidence, and hidden diversity of Andes virus in Chile revealed by genomic surveillance. . Hosts:&nbsp; Vincent Racaniello , Alan Dove , Rich Condit , and Kathy Spindler Click arrow to play Download TWiV 1383 (67 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 1:50 Court declines to block school vaccine requirements (Scotusblog) 4:39 700,000 deaths from 1977 flu pandemic is wrong (Science) 7:11 Dengue control with Wolbachia in Indonesia (Nat Med) 18:23 Genomic surveillance of Andes virus (Nat Comm) 55:00 Letters read on TWiV 1383 1:15:39 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:35:34 Kathy &#8211; Nancy Grace Roman Nancy Grace Roman telescope &nbsp;&nbsp; First images Nancy Grace Roman papers AIP digitization of a collection relating to prominent women in physics Rich &#8211; Some Scientists Have \u2018Magic Hands\u2019 in the Lab. This A.I. Is Learning Why. by Carl Zimmer ; Transfyr Alan &#8211; The Linux Command Line free eBook Vincent &#8211; The End of Everything by Katie Mack Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first appeared on This Wee",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the effects of city-wide deployment of Wolbachia-containing mosquitoes on dengue incidence, and hidden diversity of Andes virus in Chile revealed by genomic surveillance. . Hosts:&nbsp; Vincent Racaniello , Alan Dove , Rich Condit , and Kathy Spindler Click arrow to play Download TWiV 1383 (67 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 1:50 Court declines to block school vaccine requirements (Scotusblog) 4:39 700,000 deaths from 1977 flu pandemic is wrong (Science) 7:11 Dengue control with Wolbachia in Indonesia (Nat Med) 18:23 Genomic surveillance of Andes virus (Nat Comm) 55:00 Letters read on TWiV 1383 1:15:39 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:35:34 Kathy &#8211; Nancy Grace Roman ; Nancy Grace Roman telescope ; First images ; Nancy Grace Roman papers ; AIP digitization of a collection relating to prominent women in physics Rich &#8211; Some Scientists Have \u2018Magic Hands\u2019 in the Lab. This A.I. Is Learning Why. by Carl Zimmer ; Transfyr Alan &#8211; The Linux Command Line free eBook Vincent &#8211; The End of Everything by Katie Mack Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1383: Driving Down Dengue and Scaling Andes Virus first appeared on This Week in ",
       "url": "https://www.microbe.tv/twiv/twiv-1383/",
       "start_datetime": "2026-12-13T05:00:00",
       "end_datetime": null,
@@ -231,7 +197,7 @@
     {
       "id": "d8bb51e70cedc85a",
       "title": "TWiV 1384: Clinical Update With Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello&nbsp;are disheartened to learn that high pathogenicity avian flu continues to circulate on mink farms here in the United States, Senator Banks bill to reform vaccine compensation, a small relief in the attack on science by Congress\u2019 blocking of the White House\u2019s proposal to overhaul science, identification of zoonotic orthohantavirus and mammarenaviruses in the United States and how viruses spread from the bathroom throughout one\u2019s household, before Dr. Griffin deep dives into recent statistics on Ebola, RSV, influenza, SARS-CoV-2 infections and measles, new measles associated deaths in Ohio and Pennsylvania, return to the idea of global eradication of measles, use of oseltamivir for critically ill patients with influenza, association of cardiovascular outcomes with vaccination status, long-term symptoms, after hospitalization for COVID-19, and symptom burden and duration of COVID-19 and influenza. Click arrow to play Download TWiV 1384 (36 MB .mp3, 60 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly \u2018 Experiment\u2019 (NY Times) Preliminary report on H5N1 highly pathogenic avian influenza in Utah mink , August 2026 (virological.org) US lawmakers block controversial White House science overhaul (Nature) Senator Banks Introduces Bill to Reform&nbsp;Vaccine Compensation (Banks.senate.gov) Id",
+      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello&nbsp;are disheartened to learn that high pathogenicity avian flu continues to circulate on mink farms here in the United States, Senator Banks bill to reform vaccine compensation, a small relief in the attack on science by Congress\u2019 blocking of the White House\u2019s proposal to overhaul science, identification of zoonotic orthohantavirus and mammarenaviruses in the United States and how viruses spread from the bathroom throughout one\u2019s household, before Dr. Griffin deep dives into recent statistics on Ebola, RSV, influenza, SARS-CoV-2 infections and measles, new measles associated deaths in Ohio and Pennsylvania, return to the idea of global eradication of measles, use of oseltamivir for critically ill patients with influenza, association of cardiovascular outcomes with vaccination status, long-term symptoms, after hospitalization for COVID-19, and symptom burden and duration of COVID-19 and influenza. Click arrow to play Download&nbsp; TWiV 1384 (36 MB .mp3, 60 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly \u2018 Experiment\u2019 (NY Times) 2:03 Preliminary report on H5N1 highly pathogenic avian influenza in Utah mink , August 2026 (virological.org) 2:49 US lawmakers block controversial White House science overhaul (Nature) 7:14 Senator Banks Introduces Bill to Reform Vaccine Compen",
       "url": "https://www.microbe.tv/twiv/twiv-1384/",
       "start_datetime": "2026-12-19T05:00:00",
       "end_datetime": null,
@@ -248,7 +214,7 @@
     {
       "id": "e11f036c43d56e81",
       "title": "TWiV 1385: Retro Active",
-      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the ability of retrotransposons to spread from cell to cell without an envelope glycoprotein, and how retrotransposons participate in the generation of antibody diversity. . Hosts:&nbsp; Vincent Racaniello , Rich Condit , Brianne Barker , and Angela Mingarelli Click arrow to play Download TWiV 1385 (68 MB .mp3, 112 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV AI detects possible fraud in science papers (NY Times) Cell to cell transmission of retrotransposons (Cell) Retrotransposons promote antibody diversity (Cell) Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week Angela &#8211; The Future of Science. What are some big questions in science that AI might help answer? Brianne &#8211; Writing Resources for Scientists Blog Post Rich &#8211; APOD: Filaments on the Rotating Sun ; Plasma Vincent &#8211; Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1385: Retro Active first appeared on This Week in Virology .",
+      "description": "[Podcast: This Week in Virology]\n\nTWiV explains the ability of retrotransposons to spread from cell to cell without an envelope glycoprotein, and how retrotransposons participate in the generation of antibody diversity. . Hosts:&nbsp; Vincent Racaniello , Rich Condit , Brianne Barker , and Angela Mingarelli Click arrow to play Download TWiV 1385 (68 MB .mp3, 112 min) Subscribe (free):&nbsp; Apple Podcasts ,&nbsp; RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Support science education at MicrobeTV 7:25 AI detects possible fraud in science papers (NY Times) 8:48 Cell to cell transmission of retrotransposons (Cell) 19:03 Retrotransposons promote antibody diversity (Cell) 1:00:08 Timestamps by&nbsp; Jolene Ramsey. Thanks! Picks of the Week 1:30:26 Angela &#8211; The Future of Science. What are some big questions in science that AI might help answer? Brianne &#8211; Writing Resources for Scientists Blog Post Rich &#8211; APOD: Filaments on the Rotating Sun ; Plasma Vincent &#8211; Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. Intro music is by&nbsp; Ronald Jenkees Send your virology questions and comments to twiv@microbe.tv Content in this podcast should not be construed as medical advice. The post TWiV 1385: Retro Active first appeared on This Week in Virology .",
       "url": "https://www.microbe.tv/twiv/twiv-1385/",
       "start_datetime": "2026-12-20T05:00:00",
       "end_datetime": null,
@@ -265,7 +231,7 @@
     {
       "id": "87b978dd88565399",
       "title": "TWiV 1386: Clinical Update with Dr. Daniel Griffin",
-      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello are shocked to learn about three cases of MERS and 1 death in China, mpox circulation and identification of a rabid rabbit in Vermont, before Dr. Griffin deep dives into recent statistics Ebola, RSV, influenza, SARS-CoV-2 infections and measles, new measles associated deaths Indiana, the CDC\u2019s plan to eliminate measles from the US, failures that lead to the measles epidemic in Bangladesh return to the idea of global eradication of measles, the pediatric burden of RSV, vaccination as a modified of long COVID and the first NIH supported trial for long COVID in the young adult population. Click arrow to play Download TWiV 1386 (25 MB .mp3, 41 min) Subscribe (free): Apple Podcasts , RSS , email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Middle East respiratory syndrome (MERS) \u2013 China WHO) China confirms first MERS cases since 2015, with one death (Reuters) China on Alert After the Return of a Coronavirus Last Seen in 2015 (NY Times) U.S. Case Data: Monkeypox (CDC: Monkeypox) Rabies in a Domestic Rabbit in Vermont, August 2024 (NEJM: Evidence) Monty Python and the Holy Grail (Wikipedia) Rabbit of Caerbannog (Wikipedia) Monty Python The Holy Grail &#8211; The killer bunny (YouTube) INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL MEASLES DEATHS (Indiana: Department of Health) CDC Releases Plan to Regain U.S. Measles Elimination Status (CDC: Newsroom) C.D.C. Announces Strategy for U.S. to Regai",
+      "description": "[Podcast: This Week in Virology]\n\nIn his weekly clinical update, Daniel Griffin and Vincent Racaniello are shocked to learn about three cases of MERS and 1 death in China, mpox circulation and identification of a rabid rabbit in Vermont, before Dr. Griffin deep dives into recent statistics Ebola, RSV, influenza, SARS-CoV-2 infections and measles, new measles associated deaths in Indiana, the CDC\u2019s plan to eliminate measles from the US, failures that lead to the measles epidemic in Bangladesh return to the idea of global eradication of measles, the pediatric burden of RSV, vaccination as a modified treatment of long COVID and the first NIH supported trial for long COVID in the young adult population. Click arrow to play Download&nbsp; TWiV 1386 (25 MB .mp3, 41 min) Subscribe (free):&nbsp; Apple Podcasts , RSS ,&nbsp; email Become a&nbsp; patron &nbsp;of&nbsp;TWiV! Links for this episode Middle East respiratory syndrome (MERS) \u2013 China WHO) 1:56 China confirms first MERS cases since 2015, with one death (Reuters) 1:56 China on Alert After the Return of a Coronavirus Last Seen in 2015 (NY Times) 1:56 U.S. Case Data: Monkeypox (CDC: Monkeypox) 5:06 Rabies in a Domestic Rabbit in Vermont, August 2024 (NEJM: Evidence) 6:21 Monty Python and the Holy Grail (Wikipedia) 8:04 Rabbit of Caerbannog (Wikipedia) 8:11 Monty Python The Holy Grail &#8211; The killer bunny (YouTube) 7:47 INDIANA HEALTH OFFICIALS CONFIRM TWO ADDITIONAL MEASLES DEATHS (Indiana: Department of Health) 9:23 CDC Releases Plan to Regain U.S. Measles El",
       "url": "https://www.microbe.tv/twiv/twiv-1386/",
       "start_datetime": "2026-12-26T05:00:00",
       "end_datetime": null,
